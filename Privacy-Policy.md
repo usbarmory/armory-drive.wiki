@@ -1,4 +1,4 @@
-# F-Secure Armory  Drive
+# F-Secure Armory Drive
 
 ## Privacy Policy
 
