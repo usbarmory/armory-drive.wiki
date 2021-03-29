@@ -1,4 +1,4 @@
-# F-Secure Armory - encrypted drive
+# F-Secure Armory Drive
 
 ## Introduction
 
