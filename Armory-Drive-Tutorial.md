@@ -1,6 +1,10 @@
-# Tutorial
+## USB armory
 
-## step 1: Pairing
+The Armory Drive firmware is meant to be executed on the
+[USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki),
+see the following [purchasing information](https://github.com/f-secure-foundry/usbarmory/wiki#purchasing).
+
+## Step 1: Pairing
 
 If the F-Secure Armory already contains an SD card, remove it.
 
@@ -30,7 +34,7 @@ Your phone should now display the following screen:
 
 As instructed, you can now unplug the F-Secure Armory and insert an SD card.
 
-## step 2: Preparing the SD card for its first usage
+## Step 2: Preparing the SD card for its first usage
 
 Every time a new pairing is complete the encryption key material is refreshed,
 therefore the SD card needs to be initialized at the first unlock, through the
@@ -51,9 +55,8 @@ button.
 
 ![image-20201013144948000](images/image-20201013144948000.png)
 
-> :warning: due to a bug in macOS versions before Big Sur, when first plugging
-> in the F-Secure Armory, the `initialise` button will not work. In such case
-> the `Disk Utility` program must be invoked manually.
+> :warning: only on macOS versions before Big Sur, due to a macOS bug, the `Initialise...` might not work.
+> In such cases the `Disk Utility` program must be invoked manually.
 
 ![image-20201013145157395](images/image-20201013145157395.png)
 
@@ -143,8 +146,8 @@ The content of the SD card is lost.
 
 *What is the firmware technology running on the F-Secure Armory device?* 
 
-The F-Secure Armory device firmware is a unikernel written in F-Secure own
-TamaGo framework.
+The F-Secure Armory device firmware is a bare metal unikernel written in F-Secure own
+[TamaGo](https://github.com/f-secure-foundry/tamago) framework.
 
 This open source framework allows powerful and secure firmware to be created
 with minimal attack surface and dependencies, solely using a high-level memory
