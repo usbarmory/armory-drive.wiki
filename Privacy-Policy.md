@@ -1,5 +1,4 @@
-# F-Secure Armory - encrypted drive (beta)
-
+# F-Secure Armory - encrypted drive
 ## Privacy Policy
 
 The F-Secure Armory iOS application does not share any personal information or
@@ -15,7 +14,7 @@ In all cases the F-Secure Armory iOS application:
 
   * Does not store or have access to your USB armory protected encrypted data.
 
-  * Holds a Key Encryption Key which, on its own, does not allow to decrypt
+  * Holds a Key Encryption Key (KEK) which, on its own, does not allow to decrypt
     your data as it can do so only in combination with the uniquely paired USB
     armory device.
 
@@ -27,4 +26,4 @@ When iCloud backup is enabled then the [iCloud security model](https://support.a
 applies.
 
 A summary of all cryptographic key material can be found in the
-[Specifications](FIXME).
+[API Specifications](https://github.com/f-secure-foundry/armory-drive/wiki/Specifications).
