@@ -1,4 +1,5 @@
-# F-Secure Armory - encrypted drive
+# F-Secure Armory  Drive
+
 ## Privacy Policy
 
 The F-Secure Armory iOS application does not share any personal information or
