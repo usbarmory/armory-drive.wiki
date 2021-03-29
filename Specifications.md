@@ -1,10 +1,4 @@
-# F-Secure Armory - encrypted drive (beta)
-
-## Record of Revisions
-
-| Issue | Date       | Sections               | Reason for Revision                                                                           |
-|:------|------------|------------------------|-----------------------------------------------------------------------------------------------|
-| 1.0   | 2021-03-XX | -                      | First public release.                                                                         |
+# F-Secure Armory - encrypted drive
 
 ## Introduction
 
@@ -19,7 +13,7 @@ exposing to it encryption keys.
 After the unlock, the encrypted microSD is exposed to the host as a regular
 mass storage device.
 
-<span style="display:block;text-align:center">![Overview](./images/overview.png)</span>
+<span style="display:block;text-align:center">![Overview](images/overview.png)</span>
 
 ## Security model
 
@@ -87,7 +81,7 @@ and authenticate) any further message exchanged over BLE.
 Note that after completion of the pairing the UA must be restarted with an SD
 card inserted to exit pairing mode.
 
-![Pairing process](./images/pairing.png)
+![Pairing process](images/pairing.png)
 
 See `Appendix A: Key Negotiation` for more details regarding the cryptographic
 material that is exchanged during the pairing.
@@ -126,7 +120,7 @@ See `APPENDIX B: Cryptographic Key Material`.
 The companion app provides an intuitive graphical element to allow the user to
 perform lock/unlock of the encrypted drive on the UA.
 
-![Unlock](./images/unlock.png)
+![Unlock](images/unlock.png)
 
 When requested by the user, the companion app sends the KEK to the UA.
 
@@ -192,11 +186,11 @@ follows.
 
 5. The UA must be unplugged.
 
-![Version](./images/version.png)
+![Version](images/version.png)
 
 ## Session diagram
 
-![Session Diagram](./images/session_diagram_basic.png)
+![Session Diagram](images/session_diagram_basic.png)
 
 ## BLE transport
 
@@ -260,7 +254,7 @@ The MD key material is different for each UA profile.
 
 # Appendix A: Key negotiation
 
-![Key negotiation diagram](./images/key_negotiation_x509.png)
+![Key negotiation diagram](images/key_negotiation_x509.png)
 
 ## Pairing
 
@@ -361,7 +355,7 @@ the MD and the UA.
 ³ Keys stored in the MD keychain and exported in the recovery QR code or saved
   on OS backup if enabled.
 
-<span style="display:block;text-align:center">![Secure container diagram](./images/secure_container_unlock_key.png)</span>
+<span style="display:block;text-align:center">![Secure container diagram](images/secure_container_unlock_key.png)</span>
 
 <div style="page-break-after: always;"></div>
 
