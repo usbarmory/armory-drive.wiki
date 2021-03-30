@@ -29,7 +29,7 @@ Click on the `pair armory` button:
 
 Click on the `continue` button twice, then on `Scan QR-code`:
 
-![Step 1](images/step-1.png)![Step 2](images/step-2.png)![Step 3](images/step-3.png)
+<img src="images/step-1.png" width="350"> <img src="images/step-2.png" width="350"> <img src="images/step-3.png" width="350">
 
 On your computer, plug the F-Secure Armory and a new drive `F-Secure` should appear:
 
