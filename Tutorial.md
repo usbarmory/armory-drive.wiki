@@ -17,7 +17,7 @@ see the following [purchasing information](https://github.com/f-secure-foundry/u
 
 ## Step 1: Pairing
 
-If the USB armory already contains an SD card, remove it.
+If the USB armory already contains a microSD card, remove it.
 
 On your mobile phone, start the F-Secure Armory application:
 
@@ -43,17 +43,17 @@ Your phone should now display the following screen:
 
 ![image-20201013143808156](images/image-20201013143808156.png)
 
-As instructed, you can now unplug the USB armory and insert an SD card.
+As instructed, you can now unplug the USB armory and insert a microSD card.
 
-## Step 2: Preparing the SD card for its first usage
+## Step 2: Preparing the microSD card for its first usage
 
 Every time a new pairing is complete the encryption key material is refreshed,
-therefore the SD card needs to be initialized at the first unlock, through the
+therefore the microSD card needs to be initialized at the first unlock, through the
 USB armory device.
 
-**/!\ The content of the SD card will be erased, make sure to backup any important files before continuing.**
+**/!\ The content of the microSD card will be erased, make sure to backup any important files before continuing.**
 
-Formatting the SD card can be accomplished by plugging in the USB armory in your computer and pressing the `LOCKED` button, to unlock it for the first time, in the USB armory application on your phone:
+Formatting the microSD card can be accomplished by plugging in the USB armory in your computer and pressing the `LOCKED` button, to unlock it for the first time, in the USB armory application on your phone:
 
 ![image-20201013144713031](images/image-20201013144713031.png) >  ![image-20201013144821828](images/image-20201013144821828.png)
 
@@ -103,21 +103,21 @@ loss or corruption might happen if write operations are being performed.
 *How does F-Secure Armory Drive protect my data?*
 
 The USB armory device, when using the F-Secure Armory Drive firmware, performs
-on-device encryption/decryption of the SD card contents using hardware
+on-device encryption/decryption of the microSD card contents using hardware
 accelerated AES-128-CBC full disk encryption (FDE).
 
 Encryption keys are freshly created at each pairing using the device True
 Random Number Generator, to protect Bluetooth communication with mutual
-authentication and SD card contents.
+authentication and microSD card contents.
 
-The SD card encryption key is derived from the combination of:
+The microSD card encryption key is derived from the combination of:
 
   * Mobile phone generated and stored key, communicated with mutually
     authenticated and encrypted Bluetooth communication at each unlock.
 
   * USB armory unique device hardware key.
 
-This guarantees that the SD card contents can be unlocked only with the right
+This guarantees that the microSD card contents can be unlocked only with the right
 combination of USB armory device and unlocked paired mobile phone.
 
 *The drive name does not match the one I see in the mobile app!*
@@ -130,11 +130,11 @@ the device Bluetooth interface.
 
 *Can I use the F-Secure Armory Drive on an iPad?*
 
-Absolutely! But you will need another computer to format the SD card if it's the first usage, as  iPadOS does not offer the possibility to format peripherals.
+Absolutely! But you will need another computer to format the microSD card if it's the first usage, as  iPadOS does not offer the possibility to format peripherals.
 
 *Can I pair the F-Secure Armory Drive a second time?*
 
-Yes, but the pairing process will generate new encryption keys, which means the current SD card content will be lost.
+Yes, but the pairing process will generate new encryption keys, which means the current microSD card content will be lost.
 
 *What happens if I lose or break my phone?*
 
@@ -146,15 +146,15 @@ If you have a backup of the recovery QR code, you can use the `Recovery from QR 
 
 ![image-20201013154554002](images/image-20201013154554002.png)
 
-If you don't have a backup of the recovery QR code, the content of the SD card is lost.
+If you don't have a backup of the recovery QR code, the content of the microSD card is lost.
 
 *What happens if I lose or break the USB armory?*
 
-The content of the SD card is lost.
+The content of the microSD card is lost.
 
-*What happens if I lose or break the SD card?* 
+*What happens if I lose or break the microSD card?* 
 
-The content of the SD card is lost.
+The content of the microSD card is lost.
 
 *What is the firmware technology running on the USB armory?* 
 
