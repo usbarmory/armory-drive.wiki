@@ -17,7 +17,7 @@ see the following [purchasing information](https://github.com/f-secure-foundry/u
 
 ## Step 1: Pairing
 
-If the F-Secure Armory already contains an SD card, remove it.
+If the USB armory already contains an SD card, remove it.
 
 On your mobile phone, start the F-Secure Armory application:
 
@@ -31,7 +31,7 @@ Click on the `continue` button twice, then on `Scan QR-code`:
 
 <img src="images/step-1.png" width="170"> <img src="images/step-2.png" width="170"> <img src="images/step-3.png" width="170">
 
-On your computer, plug the F-Secure Armory and a new drive `F-Secure` should appear:
+On your computer, plug the USB armory and a new drive `F-Secure` should appear:
 
 ![image-20201013143550454](images/image-20201013143550454.png)
 
@@ -43,17 +43,17 @@ Your phone should now display the following screen:
 
 ![image-20201013143808156](images/image-20201013143808156.png)
 
-As instructed, you can now unplug the F-Secure Armory and insert an SD card.
+As instructed, you can now unplug the USB armory and insert an SD card.
 
 ## Step 2: Preparing the SD card for its first usage
 
 Every time a new pairing is complete the encryption key material is refreshed,
 therefore the SD card needs to be initialized at the first unlock, through the
-F-Secure Armory device.
+USB armory device.
 
 **/!\ The content of the SD card will be erased, make sure to backup any important files before continuing.**
 
-Formatting the SD card can be accomplished by plugging in the F-Secure Armory in your computer and pressing the `LOCKED` button, to unlock it for the first time, in the F-Secure Armory application on your phone:
+Formatting the SD card can be accomplished by plugging in the USB armory in your computer and pressing the `LOCKED` button, to unlock it for the first time, in the USB armory application on your phone:
 
 ![image-20201013144713031](images/image-20201013144713031.png) >  ![image-20201013144821828](images/image-20201013144821828.png)
 
@@ -100,10 +100,11 @@ loss or corruption might happen if write operations are being performed.
 
 # FAQ
 
-*How does the F-Secure Armory protect my data?*
+*How does F-Secure Armory Drive protect my data?*
 
-The F-Secure Armory encrypted the SD card contents using hardware accelerated
-AES-128-CBC full disk encryption.
+The USB armory device, when using the F-Secure Armory Drive firmware, performs
+on-device encryption/decryption of the SD card contents using hardware
+accelerated AES-128-CBC full disk encryption (FDE).
 
 Encryption keys are freshly created at each pairing using the device True
 Random Number Generator, to protect Bluetooth communication with mutual
@@ -114,12 +115,12 @@ The SD card encryption key is derived from the combination of:
   * Mobile phone generated and stored key, communicated with mutually
     authenticated and encrypted Bluetooth communication at each unlock.
 
-  * F-Secure Armory device hardware key.
+  * USB armory unique device hardware key.
 
 This guarantees that the SD card contents can be unlocked only with the right
-combination of F-Secure Armory device and unlocked paired mobile phone.
+combination of USB armory device and unlocked paired mobile phone.
 
-*The F-Secure Armory drive name does not match the one I see in the mobile app!*
+*The drive name does not match the one I see in the mobile app!*
 
 This is normal, the drive name is arbitrary and like any disk drive it can be
 changed arbitrarily by the user when formatting it.
@@ -127,11 +128,11 @@ changed arbitrarily by the user when formatting it.
 The identifier seen in the mobile app on the other hand is fixed and relates to
 the device Bluetooth interface.
 
-*Can I use the F-Secure Armory on an iPad?*
+*Can I use the F-Secure Armory Drive on an iPad?*
 
 Absolutely! But you will need another computer to format the SD card if it's the first usage, as  iPadOS does not offer the possibility to format peripherals.
 
-*Can I pair the F-Secure Armory a second time?*
+*Can I pair the F-Secure Armory Drive a second time?*
 
 Yes, but the pairing process will generate new encryption keys, which means the current SD card content will be lost.
 
@@ -147,7 +148,7 @@ If you have a backup of the recovery QR code, you can use the `Recovery from QR 
 
 If you don't have a backup of the recovery QR code, the content of the SD card is lost.
 
-*What happens if I lose or break the F-Secure Armory?*
+*What happens if I lose or break the USB armory?*
 
 The content of the SD card is lost.
 
@@ -155,11 +156,14 @@ The content of the SD card is lost.
 
 The content of the SD card is lost.
 
-*What is the firmware technology running on the F-Secure Armory device?* 
+*What is the firmware technology running on the USB armory?* 
 
-The F-Secure Armory device firmware is a bare metal unikernel written in F-Secure own
-[TamaGo](https://github.com/f-secure-foundry/tamago) framework.
+The F-Secure Armory Drive device firmware is a bare metal unikernel written in
+F-Secure own [TamaGo](https://github.com/f-secure-foundry/tamago) framework.
 
 This open source framework allows powerful and secure firmware to be created
 with minimal attack surface and dependencies, solely using a high-level memory
 safe programming language (Go).
+
+The F-Secure Armory Drive firmware is also open source and published in
+[this repository](https://github.com/f-secure-foundry/armory-drive).
