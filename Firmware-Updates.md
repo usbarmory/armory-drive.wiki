@@ -2,10 +2,14 @@ Binary releases
 ---------------
 
 F-Secure provides [binary releases](https://github.com/f-secure-foundry/armory-drive/releases)
-for the Amory Drive firmware.
+for the Armory Drive firmware.
 
-The binary release includes the `armory-drive-install` tool to guide through
-initial installation or updates of binary releases.
+The binary release includes the `armory-drive-install` tool which provides
+interactive upgrade of all installation modes and is the recommended way to
+upgrade the Armory Drive firmware.
+
+Alternatively *only users of F-Secure signed releases or unsigned releases* can
+use the [following procedure](https://github.com/f-secure-foundry/armory-drive#firmware-update).
 
 Pairing mode
 ------------
