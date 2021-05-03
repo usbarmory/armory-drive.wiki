@@ -6,7 +6,7 @@ The Armory Drive solution from F-Secure provides a pocket encrypted
 drive solution based on the [USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki).
 
 It allows one-tap unlock of a microSD backed encrypted USB drive through
-its [companion iOS appication](FIXME) over Bluetooth.
+its [companion iOS application](FIXME) over Bluetooth.
 
 See the [detailed specifications](https://github.com/f-secure-foundry/armory-drive/wiki/Specifications)
 for full explanation of the security model.
@@ -14,6 +14,8 @@ for full explanation of the security model.
 The Armory Drive firmware is meant to be executed on the
 [USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki),
 see the following [purchasing information](https://github.com/f-secure-foundry/usbarmory/wiki#purchasing).
+
+[![Watch the video](https://img.youtube.com/vi/LAk1BBpwahM/hqdefault.jpg)](https://youtu.be/LAk1BBpwahM)
 
 ## Step 1: Pairing
 
