@@ -10,7 +10,7 @@ ATM) over Bluetooth (BLE).
 
 # Installation
 
-* [Latest release](https://github.com/f-secure-foundry/armory-drive/releases)
+* [Latest release](https://github.com/f-secure-foundry/armory-drive/releases/latest)
 
 # Documentation
 
