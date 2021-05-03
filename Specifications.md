@@ -81,7 +81,7 @@ and authenticate) any further message exchanged over BLE.
 Note that after completion of the pairing the UA must be restarted with an SD
 card inserted to exit pairing mode.
 
-![Pairing process](images/pairing.png)
+<img src="images/image-20201013141713837.png" width="170"> <img src="images/step-1.png" width="170"> <img src="images/step-2.png" width="170"> <img src="images/step-3.png" width="170">
 
 See `Appendix A: Key Negotiation` for more details regarding the cryptographic
 material that is exchanged during the pairing.
@@ -120,7 +120,7 @@ See `APPENDIX B: Cryptographic Key Material`.
 The companion app provides an intuitive graphical element to allow the user to
 perform lock/unlock of the encrypted drive on the UA.
 
-![Unlock](images/unlock.png)
+![image-20201013144713031](images/image-20201013144713031.png) >  ![image-20201013144821828](images/image-20201013144821828.png)
 
 When requested by the user, the companion app sends the KEK to the UA.
 
@@ -185,8 +185,6 @@ follows.
    indicates that an error occurred.
 
 5. The UA must be unplugged.
-
-![Version](images/version.png)
 
 ## Session diagram
 
