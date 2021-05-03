@@ -8,6 +8,10 @@ The encrypted storage setup and authentication is meant to be performed with
 the F-Secure Armory mobile application (to be released - private invites only
 ATM) over Bluetooth (BLE).
 
+# Installation
+
+* [Latest release](https://github.com/f-secure-foundry/armory-drive/releases)
+
 # Documentation
 
 * [Tutorial](https://github.com/f-secure-foundry/armory-drive/wiki/Tutorial)
