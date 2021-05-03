@@ -1,4 +1,61 @@
+Welcome to the F-Secure Armory Drive wiki.
+
+This [TamaGo](https://github.com/f-secure-foundry/tamago) based unikernel
+allows encrypted USB Mass Storage interfacing for a microSD card connected to a
+[USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki).
+
+The encrypted storage setup and authentication is meant to be performed with
+the F-Secure Armory mobile application (to be released - private invites only
+ATM) over Bluetooth (BLE).
+
+# Documentation
+
+* [Tutorial](https://github.com/f-secure-foundry/armory-drive/wiki/Tutorial)
+* [Specifications](https://github.com/f-secure-foundry/armory-drive/wiki/Specifications)
+* [Firmware Updates](https://github.com/f-secure-foundry/armory-drive/wiki/Firmware-Updates)
+
 # Support
 
 If you think anything is missing on this wiki, or require further support,
 please email us at usbarmory@f-secure.com.
+
+# License
+
+Copyright (c) F-Secure Corporation
+
+This program is free software: you can redistribute it and/or modify it under
+the terms of the GNU General Public License as published by the Free Software
+Foundation under version 3 of the License.
+
+This program is distributed in the hope that it will be useful, but WITHOUT ANY
+WARRANTY; without even the implied warranty of MERCHANTABILITY or FITNESS FOR A
+PARTICULAR PURPOSE. See the GNU General Public License for more details.
+
+# Privacy Policy
+
+The F-Secure Armory iOS application does not share any personal information or
+key material outside your phone or phone backups (if enabled for the
+application).
+
+The application locally stores (e.g. on your device) the required keys to
+securely communicate with the USB armory as well as your personal Key
+Encryption Key (KEK) which is randomly generated at each pairing with the USB
+armory.
+
+In all cases the F-Secure Armory iOS application:
+
+  * Does not store or have access to your USB armory protected encrypted data.
+
+  * Holds a Key Encryption Key (KEK) which, on its own, does not allow to decrypt
+    your data as it can do so only in combination with the uniquely paired USB
+    armory device.
+
+The local device storage for cryptographic key material is done using
+[iOS Keychain services](https://developer.apple.com/documentation/security/keychain_services)
+to releases data to the application only when your device is unlocked.
+
+When iCloud backup is enabled then the [iCloud security model](https://support.apple.com/en-us/HT202303)
+applies.
+
+A summary of all cryptographic key material can be found in the
+[API Specifications](https://github.com/f-secure-foundry/armory-drive/wiki/Specifications).
