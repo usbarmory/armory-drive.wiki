@@ -15,4 +15,4 @@ Pairing mode
 ------------
 
 To set the Armory Drive firmware in pairing mode, which is required to perform firmware updates,
-simply plug it without a micro SD card inserted.
+simply use it, attached to your host, without a micro SD card inserted.
