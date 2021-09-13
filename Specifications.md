@@ -180,9 +180,8 @@ follows.
 3. The UA mass storage device must be ejected by the host, this triggers the
    firmware update process.
 
-4. A blinking white LED indicates firmware update in progress, a steady white
-   LED indicates that the procedure is complete. Alternating white and blue LED
-   indicates that an error occurred.
+4. A blinking white LED indicates firmware update in progress, the white LED
+   turns off on success, the blue LED remains solid on errors.
 
 5. The UA must be unplugged.
 
