@@ -20,6 +20,21 @@ ATM) over Bluetooth (BLE).
 * [Specifications](https://github.com/f-secure-foundry/armory-drive/wiki/Specifications)
 * [Firmware Updates](https://github.com/f-secure-foundry/armory-drive/wiki/Firmware-Updates)
 
+# Purchasing the USB armory
+
+The USB armory Mk II can be purchased at the following resellers:
+  * [Mouser](https://eu.mouser.com/new/f-secure/crowd-supply-usb-armorymkii)
+  * [Crowd Supply](https://www.crowdsupply.com/f-secure/usb-armory-mk-ii)
+  * [Hackerwarehouse](https://hackerwarehouse.com/product/usb-armory-mkii)
+  * [HackmoD](http://www.hackmod.de/USB-Armory-Stick-Mark-2)
+  * [SparkFun](https://www.sparkfun.com/products/16367)
+  * [Antratek](https://www.antratek.com/usb-armory-mk-ii-w-enclosure)
+
+On such retail units the `armory-drive-installer` tool (found in all Armory Drive [releases](https://github.com/f-secure-foundry/armory-drive/releases)) can be used to install the Armory Drive firmware.
+
+Additionally [F-Secure Foundry](https://foundry.f-secure.com) accepts orders for units pre-provisioned
+with Armory Drive firmware, in retail or bulk quantities, from companies/OEMs/resellers at usbarmory@f-secure.com.
+
 # Support
 
 If you think anything is missing on this wiki, or require further support,
