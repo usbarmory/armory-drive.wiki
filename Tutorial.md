@@ -2,7 +2,7 @@
 
 ## Introduction
 
-The Armory Drive solution from F-Secure provides a pocket encrypted
+The Armory Drive solution from [F-Secure Foundry](https://foundry.f-secure.com) provides a pocket encrypted
 drive solution based on the [USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki).
 
 It allows one-tap unlock of a microSD backed encrypted USB drive through

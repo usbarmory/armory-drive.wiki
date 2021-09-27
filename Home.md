@@ -1,12 +1,12 @@
 Welcome to the F-Secure Armory Drive wiki.
 
-This [TamaGo](https://github.com/f-secure-foundry/tamago) based unikernel
-allows encrypted USB Mass Storage interfacing for a microSD card connected to a
-[USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki).
+# Introduction
 
-The encrypted storage setup and authentication is meant to be performed with
-the F-Secure Armory mobile application (to be released - private invites only
-ATM) over Bluetooth (BLE).
+The Armory Drive solution from [F-Secure Foundry](https://foundry.f-secure.com) provides a pocket encrypted
+drive solution based on the [USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki).
+
+It allows one-tap unlock of a microSD backed encrypted USB drive through
+its companion iOS application (to be released - private invites only ATM) over Bluetooth.
 
 [![Watch the video](https://img.youtube.com/vi/LAk1BBpwahM/hqdefault.jpg)](https://youtu.be/LAk1BBpwahM)
 
@@ -19,6 +19,21 @@ ATM) over Bluetooth (BLE).
 * [Tutorial](https://github.com/f-secure-foundry/armory-drive/wiki/Tutorial)
 * [Specifications](https://github.com/f-secure-foundry/armory-drive/wiki/Specifications)
 * [Firmware Updates](https://github.com/f-secure-foundry/armory-drive/wiki/Firmware-Updates)
+
+# Purchasing the USB armory
+
+The USB armory Mk II can be purchased at the following resellers:
+  * [Mouser](https://eu.mouser.com/new/f-secure/crowd-supply-usb-armorymkii)
+  * [Crowd Supply](https://www.crowdsupply.com/f-secure/usb-armory-mk-ii)
+  * [Hackerwarehouse](https://hackerwarehouse.com/product/usb-armory-mkii)
+  * [HackmoD](http://www.hackmod.de/USB-Armory-Stick-Mark-2)
+  * [SparkFun](https://www.sparkfun.com/products/16367)
+  * [Antratek](https://www.antratek.com/usb-armory-mk-ii-w-enclosure)
+
+On such retail units the `armory-drive-installer` tool (found in all Armory Drive [releases](https://github.com/f-secure-foundry/armory-drive/releases)) can be used to install the Armory Drive firmware.
+
+Additionally [F-Secure Foundry](https://foundry.f-secure.com) accepts orders for units pre-provisioned
+with Armory Drive firmware, in retail or bulk quantities, from companies/OEMs/resellers at usbarmory@f-secure.com.
 
 # Support
 
