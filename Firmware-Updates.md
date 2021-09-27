@@ -11,21 +11,21 @@ powered by Google [transparency](https://transparency.dev/) framework.
 
 The `armory-drive-install` tool is the recommended way to upgrade the Armory Drive firmware, alternatively *only users of F-Secure signed releases or unsigned releases* can upgrade without the need for any tools using the [following procedure](https://github.com/f-secure-foundry/armory-drive#firmware-update).
 
-Pairing mode
-------------
-
-To set the Armory Drive firmware in pairing mode, which is required to perform firmware updates,
-simply use it, attached to your host, without a micro SD card inserted.
-
-Check firmware version
-----------------------
+Checking running firmware version
+---------------------------------
 
 The firmware version is represented by 7 hexadecimal digits (e.g. `efeb733`).
 To check the current firmware version set Armory Drive firmware in pairing mode (see
-previous section). An "F-Secure" disk volume should appear. The firmware
+next section). An "F-Secure" disk volume should appear. The firmware
 version can be found in the `VERSION.TXT` file.
 
 Ensure the installed firmware version corresponds to the value for the `REV`
 variable specified in the `Go build ID section` of the release notes for the
 [latest binary release](https://github.com/f-secure-foundry/armory-drive/releases/latest),
 if not a firmware update is recommended.
+
+Pairing mode
+------------
+
+To set the Armory Drive firmware in pairing mode, which is required to perform firmware updates,
+simply use it, attached to your host, without a micro SD card inserted.
