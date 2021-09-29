@@ -5,11 +5,34 @@ F-Secure provides [binary releases](https://github.com/f-secure-foundry/armory-d
 for the Armory Drive firmware, all releases include the `armory-drive-install` tool which provides
 interactive upgrade of all installation modes. 
 
+The installer and firmware work together through a combination of Secure Boot
+and Firmware Transparency frameworks to authenticate firmware updates.
+
+Secure boot allows firmware authentication with burned in read-only public keys
+as well as confidential configuration storage with device specific hardware
+keys.
+
+[Firmware Transparency](https://github.com/f-secure-foundry/armory-drive/wiki/Firmware-Transparency)
+allows tamper-evident firmware authentication by the installer as well as the
+device firmware when receiving the update.
+
+The following table summarizes the firmware authentication options supported
+by the installer.
+
+| Secure Boot        | Firmware Transparency |
+|--------------------|-----------------------|
+|           disabled | Yes                   |
+| with F-Secure keys | Yes                   |
+| with user own keys | No                    |
+
 The installer, as well as the device itself when receiving an update of F-Secure signed releases, authenticates
-all OTAs through [tamper-evident logs](https://github.com/f-secure-foundry/armory-drive-log)
+all updates through [tamper-evident logs](https://github.com/f-secure-foundry/armory-drive-log)
 powered by Google [transparency](https://transparency.dev/) framework.
 
-The `armory-drive-install` tool is the recommended way to upgrade the Armory Drive firmware, alternatively *only users of F-Secure signed releases or unsigned releases* can upgrade without the need for any tools using the [following procedure](https://github.com/f-secure-foundry/armory-drive#firmware-update).
+The `armory-drive-install` tool is the recommended way to upgrade the Armory
+Drive firmware, alternatively *only users of F-Secure signed releases or
+unsigned releases* can upgrade without the need for any tools using the
+[following procedure](https://github.com/f-secure-foundry/armory-drive#firmware-update).
 
 Checking running firmware version
 ---------------------------------

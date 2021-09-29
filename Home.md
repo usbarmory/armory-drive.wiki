@@ -14,6 +14,28 @@ its companion iOS application (to be released - private invites only ATM) over B
 
 * [Latest release](https://github.com/f-secure-foundry/armory-drive/releases/latest)
 
+The Armory Drive firmware can be installed and upgraded by the Armory Drive
+installer (`armory-drive-install` found in all releases). The installer and
+firmware work together through a combination of Secure Boot and Firmware
+Transparency frameworks to authenticate firmware updates.
+
+Secure boot allows firmware authentication with burned in read-only public keys
+as well as confidential configuration storage with device specific hardware
+keys.
+
+[Firmware Transparency](https://github.com/f-secure-foundry/armory-drive/wiki/Firmware-Transparency)
+allows tamper-evident firmware authentication by the installer as well as the
+device firmware when receiving the update.
+
+The following table summarizes the firmware authentication options supported
+by the installer.
+
+| Secure Boot        | Firmware Transparency |
+|--------------------|-----------------------|
+|           disabled | Yes                   |
+| with F-Secure keys | Yes                   |
+| with user own keys | No                    |
+
 # Documentation
 
 * [Tutorial](https://github.com/f-secure-foundry/armory-drive/wiki/Tutorial)

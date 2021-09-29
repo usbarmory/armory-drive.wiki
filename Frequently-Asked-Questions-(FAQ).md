@@ -24,8 +24,12 @@ combination of USB armory device and unlocked paired mobile phone.
 
 The F-Secure Armory Drive firmware is meant to run on [secure booted](https://github.com/f-secure-foundry/usbarmory/wiki/Secure-boot-(Mk-II)) USB armory Mk II devices.
 
-This allows firmware authentication with burned in read-only public keys as well as confidential
-configuration storage with device specific hardware keys.
+This allows firmware authentication with fused-in read-only public keys as well
+as confidential configuration storage with device specific hardware keys.
+
+Additionally [Firmware Transparency](https://github.com/f-secure-foundry/armory-drive/wiki/Firmware-Transparency)
+allows tamper-evident firmware authentication, this is performed on F-Secure
+signed releases by both the installer tool as well as the device firmware.
 
 ## The drive name does not match the one I see in the mobile app!
 
