@@ -62,3 +62,120 @@ The installer is not subject of this verification, however it is published with
 GitHub verified releases and its source code is available and reproducible
 (just like the Armory Drive firmware) from the [armory-drive
 repository](https://github.com/f-secure-foundry/armory-drive).
+
+Firmware
+--------
+
+By following the [release notes](https://github.com/f-secure-foundry/armory-drive/releases)
+every user can compile the Armory Drive source code and obtain the same binary
+firmware. This feature is called *reproducible build* and ensures the users that
+the published binary firmware corresponds to the published source code.
+
+Release
+-------
+
+For every published Armory Drive firmware the SHA256 checksum is included in the corresponding
+*release manifest* JSON file:
+
+```
+{
+  "description": "armory-drive v2021.09.22",
+  "platform_id": "UA-MKII-ULZ",
+  "revision": "v2021.09.22",
+  "artifact_sha256": {
+    "armory-drive.csf": "/f636l9GHbwub5gKdaWKP7/DA6/vPoa1JXDfGxfb6vk=",
+    "armory-drive.imx": "MVorRrFrzXT89Gu+FE4/aeX12QiGPcRoHiLuR6Kq+6g=",
+    "armory-drive.sdp": "+G9bzK+phhIXb5786VW79poRvLg4T7EnoggDV0E0tL8="
+  },
+  "source_url": "https://github.com/f-secure-foundry/armory-drive/tarball/v2021.09.22",
+  "source_sha256": "X6rkBnT+Ht3kBcJXJ7YK4RvIXEZ16VnkT5xy6iNVvBc=",
+  "tool_chain": "tamago version go1.17.1 linux/amd64",
+  "build_args": {
+    "REV": "efeb733"
+  }
+}
+```
+
+The manifest is signed with F-Secure Armory Drive firmware private key. The
+signature, in Go sumdb [signed note](https://pkg.go.dev/golang.org/x/mod/sumdb/note) format, is appended to the
+release manifest:
+
+```
+— armory-drive WpWkG+RY85Ha0j+iWxLeWI+GV8eRBnxOttH7wb3Pu4g5v2E2zCHnop0+UkR77l3YH1O8+tVwdLiTvVDTasagTsUBhwM=
+```
+
+The described signed release manifest is generated with the [create_release](https://github.com/f-secure-foundry/armory-drive-log/tree/master/cmd/create_release)
+tool.
+
+Transparency Log
+----------------
+
+The transparency log is based on a [Merkle tree](https://en.wikipedia.org/wiki/Merkle_tree) data
+structure as depicted in the following figure:
+
+![armory-drive-log-v4.png](images/armory-drive-log-v4.png)
+
+The root hash, along with the `origin name` string (e.g. `Armory Drive Prod 2`) and the `tree size` (e.g. `1`),
+is signed by the Armory Drive Log private key (the corresponding public key is
+published [here](https://github.com/f-secure-foundry/armory-drive-log/blob/master/keys/armory-drive-log.pub)).
+The signature is in Go sumdb [signed note](https://pkg.go.dev/golang.org/x/mod/sumdb/note) format:
+
+```
+Armory Drive Prod 2
+1
+KvoY5jZIlLScjQlPBPGjM1U4I4uI6N57z5tD63CpFgo=
+
+— armory-drive-log FlQbj1P9yxoOrsdhBUWS5SF2R/YiAgz6+lhj7VC1jfH5pJ0xLivnrRJmyAdumQGRg9gh/8VzUiXNkgfCuCeE+L5SKAU=
+```
+
+The signature is performed by a GitHub [action](https://github.com/f-secure-foundry/armory-drive-log/blob/master/.github/workflows/push_to_master.yaml).
+The Armory Drive Log private key is also kept on GitHub servers as it is provided to the action as
+GitHub [secret](https://docs.github.com/en/actions/security-guides/encrypted-secrets). While the Armory Drive *log* key
+is also shared with GitHub the Armory Drive *firmware* key is kept only by F-Secure.
+
+When a new firmware release needs to be published its signed release manifest is
+appended to the Armory Drive [log](https://github.com/f-secure-foundry/armory-drive-log/blob/master/log/seq/00/00/00/00/00)
+and a new checkpoint is generated:
+
+![armory-drive-log-v5.png](images/armory-drive-log-v5.png)
+
+Inclusion verification
+----------------------
+
+To ensure the firmware is valid it has to be checked that it is included in the
+transparency log. The inclusion verification is performed by both, the Armory Drive
+installer and by Armory Drive firmware itself.
+
+The installer can check the presence of the relevant hash directly against the published
+log.
+
+The Armory Drive does not have network access and therefore can not verify the inclusion
+directly from the published log. A *proof bundle* containing the new checkpoint, firmware release
+and all the leaf hashes (e.g. `HASH_1`, `HASH_2`, etc,) is required to perform the inclusion
+verification offline:
+
+```
+{
+  "NewCheckpoint": "QXJtb3J5IERyaXZlIFByb2QgMgoxCkt2b1k1alpJbExTY2pRbFBCUEdqTTFVNEk0dUk2TjU3ejV0RDYzQ3BGZ289CgrigJQgYXJtb3J5LWRyaXZlLWxvZyBGbFFiajFQOXl4b09yc2RoQlVXUzVTRjJSL1lpQWd6NitsaGo3VkMxamZINXBKMHhMaXZuclJKbXlBZHVtUUdSZzlnaC84VnpVaVhOa2dmQ3VDZUUrTDVTS0FVPQo=",
+  "FirmwareRelease": "ewogICJkZXNjcmlwdGlvbiI6ICJhcm1vcnktZHJpdmUgdjIwMjEuMDkuMjIiLAogICJwbGF0Zm9ybV9pZCI6ICJVQS1NS0lJLVVMWiIsCiAgInJldmlzaW9uIjogInYyMDIxLjA5LjIyIiwKICAiYXJ0aWZhY3Rfc2hhMjU2IjogewogICAgImFybW9yeS1kcml2ZS5jc2YiOiAiL2Y2MzZsOUdIYnd1YjVnS2RhV0tQNy9EQTYvdlBvYTFKWERmR3hmYjZ2az0iLAogICAgImFybW9yeS1kcml2ZS5pbXgiOiAiTVZvclJyRnJ6WFQ4OUd1K0ZFNC9hZVgxMlFpR1BjUm9IaUx1UjZLcSs2Zz0iLAogICAgImFybW9yeS1kcml2ZS5zZHAiOiAiK0c5YnpLK3BoaElYYjU3ODZWVzc5cG9SdkxnNFQ3RW5vZ2dEVjBFMHRMOD0iCiAgfSwKICAic291cmNlX3VybCI6ICJodHRwczovL2dpdGh1Yi5jb20vZi1zZWN1cmUtZm91bmRyeS9hcm1vcnktZHJpdmUvdGFyYmFsbC92MjAyMS4wOS4yMiIsCiAgInNvdXJjZV9zaGEyNTYiOiAiWDZya0JuVCtIdDNrQmNKWEo3WUs0UnZJWEVaMTZWbmtUNXh5NmlOVnZCYz0iLAogICJ0b29sX2NoYWluIjogInRhbWFnbyB2ZXJzaW9uIGdvMS4xNy4xIGxpbnV4L2FtZDY0IiwKICAiYnVpbGRfYXJncyI6IHsKICAgICJSRVYiOiAiZWZlYjczMyIKICB9Cn0KCuKAlCBhcm1vcnktZHJpdmUgV3BXa0crUlk4NUhhMGoraVd4TGVXSStHVjhlUkJueE90dEg3d2IzUHU0ZzV2MkUyekNIbm9wMCtVa1I3N2wzWUgxTzgrdFZ3ZExpVHZWRFRhc2FnVHNVQmh3TT0K",
+  "LeafHashes": [
+    "KvoY5jZIlLScjQlPBPGjM1U4I4uI6N57z5tD63CpFgo="
+  ]
+}
+```
+
+All the fields are base64 encoded. The inclusion of all the leaf hashes is
+required to be able to rebuild the hash tree. The firmware has the old checkpoint
+stored. The Armory Drive firmware using the proof bundle verifies that the old
+checkpoint is an ancestor of the new one ensuring the history of the tree has
+not been compromised.
+
+![inclusion-verification.png](images/inclusion-verification.png)
+
+
+Further reading
+---------------
+
+* [RFC 6962](https://datatracker.ietf.org/doc/html/rfc6962)
+* [Transparent Logs for Skeptical Clients](https://research.swtch.com/tlog)
+* [Firmware Transparency demo design](https://github.com/google/trillian-examples/blob/master/binary_transparency/firmware/docs/design/README.md)
