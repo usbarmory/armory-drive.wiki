@@ -1,5 +1,5 @@
-Firmware Transparency
----------------------
+Introduction
+------------
 
 F-Secure provides [binary releases](https://github.com/f-secure-foundry/armory-drive/releases)
 for the Armory Drive firmware, all releases include the `armory-drive-install` tool which provides
