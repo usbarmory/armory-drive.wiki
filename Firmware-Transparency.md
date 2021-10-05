@@ -63,21 +63,21 @@ GitHub verified releases and its source code is available and reproducible
 (just like the Armory Drive firmware) from the [armory-drive
 repository](https://github.com/f-secure-foundry/armory-drive).
 
-Firmware
---------
+Reproducible builds
+-------------------
 
 By following the [release notes](https://github.com/f-secure-foundry/armory-drive/releases)
-every user can compile the Armory Drive source code and obtain the same binary
-firmware. This feature is called *reproducible build* and ensures the users that
-the published binary firmware corresponds to the published source code.
+users can reproduce the Armory Drive firmware binary from source code. This leverages on Go
+properties in allowing [reproducible builds](https://blog.filippo.io/reproducing-go-binaries-byte-by-byte/),
+users can verify that the published signed firmware binary firmware matches the published source code.
 
-Release
--------
+Release manifest
+----------------
 
 For every published Armory Drive firmware the SHA256 checksum is included in the corresponding
 *release manifest* JSON file:
 
-```
+```json
 {
   "description": "armory-drive v2021.09.22",
   "platform_id": "UA-MKII-ULZ",
@@ -96,7 +96,7 @@ For every published Armory Drive firmware the SHA256 checksum is included in the
 }
 ```
 
-The manifest is signed with F-Secure Armory Drive firmware private key. The
+The manifest is signed with the F-Secure Armory Drive Firmware private key. The
 signature, in Go sumdb [signed note](https://pkg.go.dev/golang.org/x/mod/sumdb/note) format, is appended to the
 release manifest:
 
@@ -128,7 +128,7 @@ KvoY5jZIlLScjQlPBPGjM1U4I4uI6N57z5tD63CpFgo=
 — armory-drive-log FlQbj1P9yxoOrsdhBUWS5SF2R/YiAgz6+lhj7VC1jfH5pJ0xLivnrRJmyAdumQGRg9gh/8VzUiXNkgfCuCeE+L5SKAU=
 ```
 
-The signature is performed by a GitHub [action](https://github.com/f-secure-foundry/armory-drive-log/blob/master/.github/workflows/push_to_master.yaml).
+The signing is performed by a GitHub [action](https://github.com/f-secure-foundry/armory-drive-log/blob/master/.github/workflows/push_to_master.yaml).
 The Armory Drive Log private key is also kept on GitHub servers as it is provided to the action as
 GitHub [secret](https://docs.github.com/en/actions/security-guides/encrypted-secrets). While the Armory Drive *log* key
 is also shared with GitHub the Armory Drive *firmware* key is kept only by F-Secure.
@@ -144,15 +144,16 @@ Inclusion verification
 
 To ensure the firmware is valid it has to be checked that it is included in the
 transparency log. The inclusion verification is performed by both, the Armory Drive
-installer and by Armory Drive firmware itself.
+[installer](https://github.com/f-secure-foundry/armory-drive/tree/master/cmd/armory-drive-install)
+and the Armory Drive firmware itself.
 
 The installer can check the presence of the relevant hash directly against the published
 log.
 
-The Armory Drive does not have network access and therefore can not verify the inclusion
-directly from the published log. A *proof bundle* containing the new checkpoint, firmware release
-and all the leaf hashes (e.g. `HASH_1`, `HASH_2`, etc,) is required to perform the inclusion
-verification offline:
+The firmware, not having network access, is unable verify the inclusion
+directly from the published log and it does so from the previously successful update checkpoint.
+A *proof bundle* containing the new checkpoint, firmware release and all the leaf hashes (e.g. `HASH_1`, `HASH_2`, etc,)
+in base 64 encoding is passed at each update to perform the inclusion verification offline:
 
 ```
 {
@@ -164,14 +165,11 @@ verification offline:
 }
 ```
 
-All the fields are base64 encoded. The inclusion of all the leaf hashes is
-required to be able to rebuild the hash tree. The firmware has the old checkpoint
-stored. The Armory Drive firmware using the proof bundle verifies that the old
-checkpoint is an ancestor of the new one ensuring the history of the tree has
+The inclusion of all leaf hashes is required to rebuild the hash tree. The firmware stores the previous checkpoint and uses
+the new proof to verify that the old checkpoint is an ancestor of the new one, this ensures that the tree history has
 not been compromised.
 
 ![inclusion-verification.png](images/inclusion-verification.png)
-
 
 Further reading
 ---------------
