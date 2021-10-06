@@ -8,7 +8,7 @@ interactive upgrade of all installation modes.
 The installer and firmware work together through a combination of Secure Boot
 and Firmware Transparency frameworks to authenticate firmware updates.
 
-Secure boot allows firmware authentication with burned in read-only public keys
+Secure boot allows firmware authentication with burned in read-only public keys,
 as well as confidential configuration storage with device specific hardware
 keys.
 
@@ -36,11 +36,11 @@ firmware public [key](https://github.com/f-secure-foundry/armory-drive-log/blob/
 Threat model
 ------------
 
-In case a malicious actor gains access to the Armory Drive firmware private key a
-compromised release of Armory Drive firmware would be published, or delivered by
+In case a malicious actor gains access to the Armory Drive firmware private key, a
+compromised release of Armory Drive firmware could be published, or delivered by
 other means, to users.
 
-Such malicious release would be installed by the user without any warning: all
+Such a malicious release could be installed by the user without any warning: all
 the signature verifications performed during installation or upgrade will
 succeed.
 
@@ -48,17 +48,17 @@ To counteract such potential attacks the Armory Drive firmware and the Armory
 Drive installer implement Firmware Transparency, in a similar manner to
 [Certificate Transparency](https://en.wikipedia.org/wiki/Certificate_Transparency).
 
-The publicly verifiable log allows users to verify that the copy of the
-firmware their are retrieving is identical to the one of all other users.
+The publicly verifiable log allows users to verify that the firmware image
+they are retrieving is identical to the version all other users see.
 
-The verification is performed by the Armory Drive installer on the downloaded
-firmware and also by the on-device Armory Drive firmware during the upgrade
+The verification is performed by the Armory Drive installer upon downloaded
+of the firmware and also by the firmware running on-device during the upgrade
 procedure.
 
-This also means that no releases can be published silently as a release is not
-valid if it has not been published in the log.
+This means that no firmware releases can be "silently" published, as a release is not
+valid unless it has been added to the log.
 
-The installer is not subject of this verification, however it is published with
+The installer is not subject to this verification, however it is published with
 GitHub verified releases and its source code is available and reproducible
 (just like the Armory Drive firmware) from the [armory-drive
 repository](https://github.com/f-secure-foundry/armory-drive).
@@ -67,15 +67,18 @@ Reproducible builds
 -------------------
 
 By following the [release notes](https://github.com/f-secure-foundry/armory-drive/releases)
-users can reproduce the Armory Drive firmware binary from source code. This leverages on Go
-properties in allowing [reproducible builds](https://blog.filippo.io/reproducing-go-binaries-byte-by-byte/),
-users can verify that the published signed firmware binary firmware matches the published source code.
+users can precisely reproduce the Armory Drive firmware binary from source code.
+This leverages Go's native support for 
+[reproducible builds](https://blog.filippo.io/reproducing-go-binaries-byte-by-byte/),
+enabling users to verify that the published signed firmware binary firmware matches
+the published source code.
 
 Release manifest
 ----------------
 
-For every published Armory Drive firmware the SHA256 checksum is included in the corresponding
-*release manifest* JSON file:
+A JSON *release manifest* exists for every published Armory Drive firmware.
+This manifest contains information about the release, including the firmware's
+SHA256 checksum:
 
 ```json
 {
@@ -97,14 +100,15 @@ For every published Armory Drive firmware the SHA256 checksum is included in the
 ```
 
 The manifest is signed with the F-Secure Armory Drive Firmware private key. The
-signature, in Go sumdb [signed note](https://pkg.go.dev/golang.org/x/mod/sumdb/note) format, is appended to the
-release manifest:
+signature, in Go sumdb [signed note](https://pkg.go.dev/golang.org/x/mod/sumdb/note) format,
+is appended to the release manifest:
 
 ```
 — armory-drive WpWkG+RY85Ha0j+iWxLeWI+GV8eRBnxOttH7wb3Pu4g5v2E2zCHnop0+UkR77l3YH1O8+tVwdLiTvVDTasagTsUBhwM=
 ```
 
-The described signed release manifest is generated with the [create_release](https://github.com/f-secure-foundry/armory-drive-log/tree/master/cmd/create_release)
+These signed release manifests are generated with the
+[create_release](https://github.com/f-secure-foundry/armory-drive-log/tree/master/cmd/create_release)
 tool.
 
 Transparency Log
@@ -115,10 +119,11 @@ structure as depicted in the following figure:
 
 ![armory-drive-log-v4.png](images/armory-drive-log-v4.png)
 
-The root hash, along with the `origin name` string (e.g. `Armory Drive Prod 2`) and the `tree size` (e.g. `1`),
-is signed by the Armory Drive Log private key (the corresponding public key is
-published [here](https://github.com/f-secure-foundry/armory-drive-log/blob/master/keys/armory-drive-log.pub)).
-The signature is in Go sumdb [signed note](https://pkg.go.dev/golang.org/x/mod/sumdb/note) format:
+The log's root hash, along with the `origin name` string (e.g. `Armory Drive Prod 2`)
+and `tree size` (e.g. `1`), are written to a `checkpoint` which is signed by the
+Armory Drive Log private key (the corresponding public key is published
+[here](https://github.com/f-secure-foundry/armory-drive-log/blob/master/keys/armory-drive-log.pub)).
+Again, the signature is in Go sumdb [signed note](https://pkg.go.dev/golang.org/x/mod/sumdb/note) format:
 
 ```
 Armory Drive Prod 2
@@ -128,13 +133,19 @@ KvoY5jZIlLScjQlPBPGjM1U4I4uI6N57z5tD63CpFgo=
 — armory-drive-log FlQbj1P9yxoOrsdhBUWS5SF2R/YiAgz6+lhj7VC1jfH5pJ0xLivnrRJmyAdumQGRg9gh/8VzUiXNkgfCuCeE+L5SKAU=
 ```
 
-The signing is performed by a GitHub [action](https://github.com/f-secure-foundry/armory-drive-log/blob/master/.github/workflows/push_to_master.yaml).
-The Armory Drive Log private key is also kept on GitHub servers as it is provided to the action as
-GitHub [secret](https://docs.github.com/en/actions/security-guides/encrypted-secrets). While the Armory Drive *log* key
-is also shared with GitHub the Armory Drive *firmware* key is kept only by F-Secure.
+The creation and signing of this checkpoint is performed by a GitHub action triggered by the
+[push_to_master](https://github.com/f-secure-foundry/armory-drive-log/blob/master/.github/workflows/push_to_master.yaml)
+workflow.
+
+The Armory Drive Log private key is kept on GitHub servers so that it can be
+provided to the action in the form of a GitHub
+[secret](https://docs.github.com/en/actions/security-guides/encrypted-secrets).
+While the Armory Drive *log* key is shared with GitHub the Armory Drive *firmware*
+key is tighly controlled and known only by F-Secure.
 
 When a new firmware release needs to be published its signed release manifest is
-appended to the Armory Drive [log](https://github.com/f-secure-foundry/armory-drive-log/blob/master/log/seq/00/00/00/00/00)
+appended to the Armory Drive
+[log](https://github.com/f-secure-foundry/armory-drive-log/blob/master/log/seq/00/00/00/00/00)
 and a new checkpoint is generated:
 
 ![armory-drive-log-v5.png](images/armory-drive-log-v5.png)
@@ -142,8 +153,8 @@ and a new checkpoint is generated:
 Inclusion verification
 ----------------------
 
-To ensure the firmware is valid it has to be checked that it is included in the
-transparency log. The inclusion verification is performed by both, the Armory Drive
+To ensure the firmware is valid, clients must verify that it is present in the
+transparency log. The inclusion verification is performed by both the Armory Drive
 [installer](https://github.com/f-secure-foundry/armory-drive/tree/master/cmd/armory-drive-install)
 and the Armory Drive firmware itself.
 
@@ -151,9 +162,11 @@ The installer can check the presence of the relevant hash directly against the p
 log.
 
 The firmware, not having network access, is unable verify the inclusion
-directly from the published log and it does so from the previously successful update checkpoint.
-A *proof bundle* containing the new checkpoint, firmware release and all the leaf hashes (e.g. `HASH_1`, `HASH_2`, etc,)
-in base 64 encoding is passed at each update to perform the inclusion verification offline:
+directly with the log but instead does so via a *proof bundle* passed from
+the installer.
+This *proof bundle* contains a new checkpoint covering the new firware release, the
+firmware manifest, and all the leaf hashes from the log (i.e. `HASH_1`, `HASH_2`, … , etc.)
+Note that these fields are all base64 encoded:
 
 ```json
 {
@@ -165,9 +178,9 @@ in base 64 encoding is passed at each update to perform the inclusion verificati
 }
 ```
 
-The inclusion of all leaf hashes is required to rebuild the hash tree. The firmware stores the previous checkpoint and uses
-the new proof to verify that the old checkpoint is an ancestor of the new one, this ensures that the tree history has
-not been compromised.
+The presence of the leaf hashes allows the firmware to prove to itself that the
+checkpoint provided when the the currently-running firmware was installed is consistent
+with (i.e. an ancestor of) the new one, ensuring that the tree history has not been compromised.
 
 ![inclusion-verification.png](images/inclusion-verification.png)
 
