@@ -6,13 +6,20 @@ The Armory Drive solution from [F-Secure Foundry](https://foundry.f-secure.com) 
 drive solution based on the [USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki).
 
 It allows one-tap unlock of a microSD backed encrypted USB drive through
-its companion iOS application (to be released - private invites only ATM) over Bluetooth.
+its companion [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524).
 
 [![Watch the video](https://img.youtube.com/vi/LAk1BBpwahM/hqdefault.jpg)](https://youtu.be/LAk1BBpwahM)
 
 # Installation
 
-* [Latest release](https://github.com/f-secure-foundry/armory-drive/releases/latest)
+The Armory Drive firmware must be installed on your
+[USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki) device.
+
+The [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524) must be
+installed on your mobile device.
+
+* [Latest firmware release](https://github.com/f-secure-foundry/armory-drive/releases/latest)
+* [Latest iOS app release](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524)
 
 The Armory Drive firmware can be installed and upgraded by the Armory Drive
 installer (`armory-drive-install` found in all releases). The installer and

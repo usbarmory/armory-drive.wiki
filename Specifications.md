@@ -2,9 +2,10 @@
 
 ## Introduction
 
-This document describe the functioning of the F-Secure Armory iOS mobile
-application (companion app), running on the user Mobile Device (MD) and its
-interaction with the disk encryption firmware running on the USB armory (UA).
+This document describe the functioning of the
+[F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524) ,
+running on the user Mobile Device (MD) and its interaction with the disk
+encryption firmware running on the USB armory (UA).
 
 The companion app allows the user to safely unlock, over Bluetooth (BLE), an
 encrypted microSD inserted on the UA, on untrusted hosts (e.g. laptop) without

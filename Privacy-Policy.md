@@ -2,16 +2,16 @@
 
 ## Privacy Policy
 
-The F-Secure Armory iOS application does not share any personal information or
-key material outside your phone or phone backups (if enabled for the
-application).
+The [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524)
+does not share any personal information or key material outside your phone or
+phone backups (if enabled for the application).
 
 The application locally stores (e.g. on your device) the required keys to
 securely communicate with the USB armory as well as your personal Key
 Encryption Key (KEK) which is randomly generated at each pairing with the USB
 armory.
 
-In all cases the F-Secure Armory iOS application:
+In all cases the F-Secure Armory Drive iOS application:
 
   * Does not store or have access to your USB armory protected encrypted data.
 
