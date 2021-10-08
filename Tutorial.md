@@ -32,7 +32,7 @@ installed on your mobile device.
 
 If the USB armory already contains a microSD card, remove it.
 
-On your mobile phone, start the F-Secure Armory application:
+On your mobile phone, start the [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524):
 
 ![image-20201013140540844](images/image-20201013140540844.png)
 
@@ -44,7 +44,7 @@ Click on the `continue` button twice, then on `Scan QR-code`:
 
 <img src="images/step-1.png" width="170"> <img src="images/step-2.png" width="170"> <img src="images/step-3.png" width="170">
 
-On your computer, plug the USB armory and a new drive `F-Secure` should appear:
+On your computer, plug the USB armory and a new `F-Secure` disk should appear:
 
 ![image-20201013143550454](images/image-20201013143550454.png)
 
@@ -70,7 +70,7 @@ Formatting the microSD card can be accomplished by plugging in the USB armory in
 
 ![image-20201013144713031](images/image-20201013144713031.png) >  ![image-20201013144821828](images/image-20201013144821828.png)
 
-Your computer should offer you an option to format the drive.
+Your computer should offer you an option to format the disk.
 
 ### macOS
 
@@ -84,7 +84,7 @@ button.
 
 ![image-20201013145157395](images/image-20201013145157395.png)
 
-Select the `F-Secure Armory Media` disk and click the `erase` button:
+Select the `F-Secure` disk and click the `erase` button:
 
 ![image-20201013152255164](images/image-20201013152255164.png)
 
@@ -96,11 +96,11 @@ Wait for the completion of the format operation:
 
 ![image-20201013152730239](images/image-20201013152730239.png)
 
-A new drive `F-Secure Armory Media` should appear:
+A new `F-Secure` disk should appear:
 
 ![image-20201013150128586](images/image-20201013150128586.png)
 
-You can now drag and drop files to your encrypted drive. When you are done, eject the drive:
+You can now drag and drop files to your encrypted drive. When you are done, eject the disk:
 
 ![image-20201013150242119](images/image-20201013150242119.png)
 
