@@ -110,3 +110,13 @@ The armory can be also locked manually at any time either through the mobile
 application or by simply detaching it. When detaching it without safe removal
 (e.g. eject) the same common recommendations of standard drives apply, data
 loss or corruption might happen if write operations are being performed.
+
+## Backup
+
+Your data can be lost without proper care or backup, make sure to read the [FAQ](https://github.com/f-secure-foundry/armory-drive/wiki/Frequently-Asked-Questions-(FAQ)) and specifically the following items:
+
+* [What happens if I lose or break my phone?](https://github.com/f-secure-foundry/armory-drive/wiki/Frequently-Asked-Questions-(FAQ)#what-happens-if-i-lose-or-break-my-phone)
+* [What happens if I lose or break the USB armory?](https://github.com/f-secure-foundry/armory-drive/wiki/Frequently-Asked-Questions-(FAQ)#what-happens-if-i-lose-or-break-the-microsd-card)
+* [What happens if I lose or break the microSD card?](https://github.com/f-secure-foundry/armory-drive/wiki/Frequently-Asked-Questions-(FAQ)#what-happens-if-i-lose-or-break-the-microsd-card)
+
+In case data loss is a concern, carefully review the available recovery options to plan ahead.
