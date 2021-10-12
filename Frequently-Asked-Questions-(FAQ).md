@@ -56,6 +56,10 @@ Absolutely! But you will need another computer to format the microSD card if it'
 
 Yes, but the pairing process will generate new encryption keys, which means the current microSD card content will be lost.
 
+## Can I pair with more than one F-Secure Armory Drive
+
+Yes, an arbitrary number of USB armory devices, running the Armory Drive firmware, can be paired and selected for use in the mobile app, each device will be assigned its own key material and treated separately.
+
 ## What happens if I lose or break my phone?
 
 On iOS, if the iCloud keychain is enabled, the application and its settings will be restored automatically.
