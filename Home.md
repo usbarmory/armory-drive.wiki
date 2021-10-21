@@ -46,6 +46,7 @@ by the installer.
 # Documentation
 
 * [Tutorial](https://github.com/f-secure-foundry/armory-drive/wiki/Tutorial)
+* [Frequently Asked Questions (FAQ)](https://github.com/f-secure-foundry/armory-drive/wiki/Frequently-Asked-Questions-(FAQ))
 * [Specifications](https://github.com/f-secure-foundry/armory-drive/wiki/Specifications)
 * [Firmware Updates](https://github.com/f-secure-foundry/armory-drive/wiki/Firmware-Updates)
 
