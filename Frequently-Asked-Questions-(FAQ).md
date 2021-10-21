@@ -5,7 +5,7 @@
 1. Install our [firmware release](https://github.com/f-secure-foundry/armory-drive/releases) on a
    your [USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki).
 
-2. Download the [F-Secure Armory Drive iOS app](F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524)
+2. Download the [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524)
 
 3. Follow the [Tutorial](https://github.com/f-secure-foundry/armory-drive/wiki/Tutorial).
 
