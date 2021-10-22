@@ -48,6 +48,15 @@ changed arbitrarily by the user when formatting it.
 The identifier seen in the mobile app on the other hand is fixed and relates to
 the device Bluetooth interface.
 
+## When locking the drive from the mobile application the OS still sees a disk.
+
+Windows and Linux correctly detect external locking as drive eject, macOS however does not handle this scenario correctly and shows
+an unresponsive drive in this case (the drive is effectively locked and data no longer accessible).
+
+While the armory can be locked manually at any time either through the mobile application or by simply detaching it, it is always recommended to simply eject the drive from the OS, as this locks the drive wiping out data decryption keys from the armory internal memory. 
+
+When detaching without safe removal (e.g. eject) the same common recommendations of standard drives apply, data loss or corruption might happen if write operations are being performed. Also for this reason it is always recommended to simply eject the drive from the OS to lock it.
+
 ## Can I use the F-Secure Armory Drive on an iPad?
 
 Absolutely! But you will need another computer to format the microSD card if it's the first usage, as  iPadOS does not offer the possibility to format peripherals.
