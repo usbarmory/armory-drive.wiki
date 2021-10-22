@@ -107,9 +107,19 @@ You can now drag and drop files to your encrypted drive. When you are done, ejec
 On your phone, the armory should lock itself automatically.
 
 The armory can be also locked manually at any time either through the mobile
-application or by simply detaching it. When detaching it without safe removal
-(e.g. eject) the same common recommendations of standard drives apply, data
-loss or corruption might happen if write operations are being performed.
+application or by simply detaching it, though it is always recommended to simply eject the
+drive from the OS. When detaching it without safe removal (e.g. eject) the same common recommendations
+of standard drives apply, data loss or corruption might happen if write operations are being performed.
+
+## Normal operation
+
+A paired Armory Drive, with an initialized microSD card, can be used as any USB drive while unlocked through the mobile application.
+
+To lock the drive simply eject it from your OS, alternatively it can be locked from the mobile application or unplugged (not recommended as data loss or corruption might happen).
+
+## Face ID & Passcode authentication
+
+The application supports Face ID or passcode authentication for the unlock operation, if undesired it can be disabled in the `Info` section of the mobile application.
 
 ## Backup
 
