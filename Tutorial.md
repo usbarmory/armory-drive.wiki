@@ -19,14 +19,14 @@ The Armory Drive firmware is meant to be executed on the
 [USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki),
 see the following [purchasing information](https://github.com/f-secure-foundry/usbarmory/wiki#purchasing).
 
-The Armory Drive firmware must be installed on your
-[USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki) device.
-
 The [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524) must be
 installed on your mobile device.
 
 * [Latest firmware release](https://github.com/f-secure-foundry/armory-drive/releases/latest)
 * [Latest iOS app release](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524)
+
+The Armory Drive firmware can be installed and upgraded by the Armory Drive
+installer (`armory-drive-install` found in all releases).
 
 ## Step 1: Pairing
 
