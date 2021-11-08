@@ -58,7 +58,6 @@ The USB armory Mk II can be purchased at the following resellers:
   * [Hackerwarehouse](https://hackerwarehouse.com/product/usb-armory-mkii)
   * [HackmoD](http://www.hackmod.de/USB-Armory-Stick-Mark-2)
   * [SparkFun](https://www.sparkfun.com/products/16367)
-  * [Antratek](https://www.antratek.com/usb-armory-mk-ii-w-enclosure)
 
 On such retail units the `armory-drive-installer` tool (found in all Armory Drive [releases](https://github.com/f-secure-foundry/armory-drive/releases)) can be used to install the Armory Drive firmware.
 
