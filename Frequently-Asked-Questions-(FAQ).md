@@ -9,6 +9,13 @@
 
 3. Follow the [Tutorial](https://github.com/f-secure-foundry/armory-drive/wiki/Tutorial).
 
+## A firmware upgrade/installation was suddenly interrupted or failed, what do I do?
+
+In case a firmware installation or upgrade is suddenly interrupted (e.g. power loss) it might be
+necessary to perform an emergency recovery.
+
+To do so launch the `armory-drive-install` tool, included with all [binary releases](https://github.com/f-secure-foundry/armory-drive/releases), with the `-R` flag and follow instructions.
+
 ## How does F-Secure Armory Drive protect my data?
 
 The USB armory device, when using the F-Secure Armory Drive firmware, performs
