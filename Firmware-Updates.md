@@ -52,3 +52,11 @@ Pairing mode
 
 To set the Armory Drive firmware in pairing mode, which is required to perform firmware updates,
 simply use it, attached to your host, without a micro SD card inserted.
+
+Recovery from corrupted installs/upgrades
+------------------------------------------
+
+In case a firmware installation or upgrade is suddenly interrupted (e.g. power loss) it might be
+necessary to perform an emergency recovery.
+
+To do so launch the `armory-drive-install` tool with the `-R` flag and follow instructions.
