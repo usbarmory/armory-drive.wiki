@@ -2,8 +2,8 @@ Introduction
 ------------
 
 F-Secure provides [binary releases](https://github.com/f-secure-foundry/armory-drive/releases)
-for the Armory Drive firmware, all releases include the `armory-drive-install` tool which provides
-interactive upgrade of all installation modes. 
+for the [Armory Drive](https://github.com/f-secure-foundry/armory-drive/wiki) firmware, all
+releases include the `armory-drive-install` tool which provides interactive upgrade of all installation modes. 
 
 The installer and firmware work together through a combination of Secure Boot
 and Firmware Transparency frameworks to authenticate firmware updates.
