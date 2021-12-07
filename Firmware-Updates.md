@@ -27,7 +27,7 @@ by the installer.
 
 The installer, as well as the device itself when receiving an update of F-Secure signed releases, authenticates
 all updates through [tamper-evident logs](https://github.com/f-secure-foundry/armory-drive-log)
-powered by Google [transparency](https://transparency.dev/) framework.
+powered by Google [transparency](https://binary.transparency.dev/) framework.
 
 The `armory-drive-install` tool is the recommended way to upgrade the Armory
 Drive firmware, alternatively *only users of F-Secure signed releases or

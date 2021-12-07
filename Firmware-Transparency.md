@@ -16,7 +16,7 @@ keys.
 
 Firmware Transparency enables the installer and the device to authenticate
 all updates through [tamper-evident logs](https://github.com/f-secure-foundry/armory-drive-log)
-powered by Google [transparency](https://transparency.dev/) framework.
+powered by Google [transparency](https://binary.transparency.dev/) framework.
 
 The following table summarizes the firmware authentication options supported
 by the installer.
