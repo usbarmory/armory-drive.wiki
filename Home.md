@@ -7,7 +7,7 @@ The [Armory Drive](https://www.f-secure.com/armory-drive) from [F-Secure Foundry
 It allows one-tap unlock of a microSD backed encrypted USB drive through
 its companion [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524).
 
-[![Watch the video](https://img.youtube.com/vi/LAk1BBpwahM/hqdefault.jpg)](https://youtu.be/LAk1BBpwahM)
+[![Watch the video](https://img.youtube.com/vi/Sv2wdVkp03A/hqdefault.jpg)](https://youtu.be/Sv2wdVkp03A)
 
 # Installation
 

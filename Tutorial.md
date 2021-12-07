@@ -11,7 +11,7 @@ its companion [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-se
 See the [detailed specifications](https://github.com/f-secure-foundry/armory-drive/wiki/Specifications)
 for full explanation of the security model.
 
-[![Watch the video](https://img.youtube.com/vi/LAk1BBpwahM/hqdefault.jpg)](https://youtu.be/LAk1BBpwahM)
+[![Watch the video](https://img.youtube.com/vi/Sv2wdVkp03A/hqdefault.jpg)](https://youtu.be/Sv2wdVkp03A)
 
 ## Installation
 
