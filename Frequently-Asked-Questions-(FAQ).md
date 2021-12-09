@@ -38,7 +38,7 @@ combination of USB armory device and unlocked paired mobile phone.
 
 ## How does the USB armory protects F-Secure Armory Drive firmware and configuration?
 
-The F-Secure Armory Drive firmware is meant to run on [secure Booted](https://github.com/f-secure-foundry/usbarmory/wiki/Secure-boot-(Mk-II))
+The F-Secure Armory Drive firmware is meant to run on [Secure Booted](https://github.com/f-secure-foundry/usbarmory/wiki/Secure-boot-(Mk-II))
 USB armory Mk II devices.
 
 [Secure boot](https://github.com/f-secure-foundry/armory-drive/wiki/Secure-Boot)
@@ -92,11 +92,13 @@ If you don't have a backup of the recovery QR code, the content of the microSD c
 
 ## What happens if I lose or break the USB armory?
 
-The content of the microSD card is lost.
+The contents of the microSD card are lost in either case as the USB armory [holds part of the decryption key](https://github.com/f-secure-foundry/armory-drive/wiki/Frequently-Asked-Questions-(FAQ)#how-does-f-secure-armory-drive-protect-my-data).
+
+This also means that a malicious party cannot extract the full decryption key from a stolen unit.
 
 ## What happens if I lose or break the microSD card?
 
-The content of the microSD card is lost.
+The contents of the microSD card are lost.
 
 ## What is the firmware technology running on the USB armory?
 
