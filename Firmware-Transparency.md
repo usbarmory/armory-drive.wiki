@@ -10,9 +10,9 @@ releases include the `armory-drive-install` tool which provides interactive upgr
 The installer and firmware work together through a combination of Secure Boot
 and Firmware Transparency frameworks to authenticate firmware updates.
 
-Secure boot allows firmware authentication with burned in read-only public keys,
-as well as confidential configuration storage with device specific hardware
-keys.
+[Secure boot](https://github.com/f-secure-foundry/armory-drive/wiki/Secure-Boot)
+allows firmware authentication with burned in read-only public keys, as well as
+confidential configuration storage with device specific hardware keys.
 
 Firmware Transparency enables the installer and the device to authenticate
 all updates through [tamper-evident logs](https://github.com/f-secure-foundry/armory-drive-log)
