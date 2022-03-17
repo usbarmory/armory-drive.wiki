@@ -1,18 +1,18 @@
 Binary releases
 ---------------
 
-F-Secure provides [binary releases](https://github.com/f-secure-foundry/armory-drive/releases)
+F-Secure provides [binary releases](https://github.com/usbarmory/armory-drive/releases)
 for the Armory Drive firmware, all releases include the `armory-drive-install` tool which provides
 interactive upgrade of all installation modes. 
 
 The installer and firmware work together through a combination of Secure Boot
 and Firmware Transparency frameworks to authenticate firmware updates.
 
-[Secure boot](https://github.com/f-secure-foundry/armory-drive/wiki/Secure-Boot)
+[Secure boot](https://github.com/usbarmory/armory-drive/wiki/Secure-Boot)
 allows firmware authentication with burned in read-only public keys, as well as
 confidential configuration storage with device specific hardware keys.
 
-[Firmware Transparency](https://github.com/f-secure-foundry/armory-drive/wiki/Firmware-Transparency)
+[Firmware Transparency](https://github.com/usbarmory/armory-drive/wiki/Firmware-Transparency)
 allows tamper-evident firmware authentication by the installer as well as the
 device firmware when receiving the update.
 
@@ -26,13 +26,13 @@ by the installer.
 | with user own keys | No                    |
 
 The installer, as well as the device itself when receiving an update of F-Secure signed releases, authenticates
-all updates through [tamper-evident logs](https://github.com/f-secure-foundry/armory-drive-log)
+all updates through [tamper-evident logs](https://github.com/usbarmory/armory-drive-log)
 powered by Google [transparency](https://binary.transparency.dev/) framework.
 
 The `armory-drive-install` tool is the recommended way to upgrade the Armory
 Drive firmware, alternatively *only users of F-Secure signed releases or
 unsigned releases* can upgrade without the need for any tools using the
-[following procedure](https://github.com/f-secure-foundry/armory-drive#firmware-update).
+[following procedure](https://github.com/usbarmory/armory-drive#firmware-update).
 
 Checking running firmware version
 ---------------------------------
@@ -44,7 +44,7 @@ version can be found in the `VERSION.TXT` file.
 
 Ensure the installed firmware version corresponds to the value for the `REV`
 variable specified in the `Go build ID section` of the release notes for the
-[latest binary release](https://github.com/f-secure-foundry/armory-drive/releases/latest),
+[latest binary release](https://github.com/usbarmory/armory-drive/releases/latest),
 if not a firmware update is recommended.
 
 Pairing mode

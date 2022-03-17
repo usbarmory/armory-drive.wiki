@@ -1,4 +1,4 @@
-F-Secure provides [binary releases](https://github.com/f-secure-foundry/armory-drive/releases)
+F-Secure provides [binary releases](https://github.com/usbarmory/armory-drive/releases)
 for the Armory Drive firmware.
 
 The binary release includes the `armory-drive-installer` tool (for Linux,
@@ -16,8 +16,8 @@ The installer supports the following installation modes:
   target USB armory, fully converting the device to exclusive use with Armory
   Drive releases signed by F-Secure.
 
-  These releases also enable [authenticated updates](https://github.com/f-secure-foundry/armory-drive/wiki/Firmware-Transparency)
-  through [tamper-evident logs](https://github.com/f-secure-foundry/armory-drive-log)
+  These releases also enable [authenticated updates](https://github.com/usbarmory/armory-drive/wiki/Firmware-Transparency)
+  through [tamper-evident logs](https://github.com/usbarmory/armory-drive-log)
   powered by Google [transparency](https://binary.transparency.dev/) framework.
 
 * User signed releases: the installation of such firmware images

@@ -1,21 +1,21 @@
 Introduction
 ------------
 
-The [Armory Drive](https://www.f-secure.com/armory-drive) from [F-Secure Foundry](https://foundry.f-secure.com) provides a pocket encrypted drive solution based on the [USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki). It allows one-tap unlock of a microSD backed encrypted USB drive through its companion [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524).
+The [Armory Drive](https://www.f-secure.com/armory-drive) from [F-Secure Foundry](https://foundry.f-secure.com) provides a pocket encrypted drive solution based on the [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki). It allows one-tap unlock of a microSD backed encrypted USB drive through its companion [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524).
 
-F-Secure provides [binary releases](https://github.com/f-secure-foundry/armory-drive/releases)
-for the [Armory Drive](https://github.com/f-secure-foundry/armory-drive/wiki) firmware, all
+F-Secure provides [binary releases](https://github.com/usbarmory/armory-drive/releases)
+for the [Armory Drive](https://github.com/usbarmory/armory-drive/wiki) firmware, all
 releases include the `armory-drive-install` tool which provides interactive upgrade of all installation modes. 
 
 The installer and firmware work together through a combination of Secure Boot
 and Firmware Transparency frameworks to authenticate firmware updates.
 
-[Secure boot](https://github.com/f-secure-foundry/armory-drive/wiki/Secure-Boot)
+[Secure boot](https://github.com/usbarmory/armory-drive/wiki/Secure-Boot)
 allows firmware authentication with burned in read-only public keys, as well as
 confidential configuration storage with device specific hardware keys.
 
 Firmware Transparency enables the installer and the device to authenticate
-all updates through [tamper-evident logs](https://github.com/f-secure-foundry/armory-drive-log)
+all updates through [tamper-evident logs](https://github.com/usbarmory/armory-drive-log)
 powered by Google [transparency](https://binary.transparency.dev/) framework.
 
 The following table summarizes the firmware authentication options supported
@@ -28,12 +28,12 @@ by the installer.
 | with user own keys | No                    |
 
 All the published Armory Drive firmware
-[releases](https://github.com/f-secure-foundry/armory-drive/releases) are
+[releases](https://github.com/usbarmory/armory-drive/releases) are
 signed with the F-Secure Armory Drive firmware private key, each release is also appended to a
-[publicly verifiable log](https://github.com/f-secure-foundry/armory-drive-log).
+[publicly verifiable log](https://github.com/usbarmory/armory-drive-log).
 
 The authenticity of each release is verified with the corresponding F-Secure Armory Drive
-firmware public [key](https://github.com/f-secure-foundry/armory-drive-log/blob/master/keys/armory-drive.pub).
+firmware public [key](https://github.com/usbarmory/armory-drive-log/blob/master/keys/armory-drive.pub).
 
 Threat model
 ------------
@@ -63,12 +63,12 @@ valid unless it has been added to the log.
 The installer is not subject to this verification, however it is published with
 GitHub verified releases and its source code is available and reproducible
 (just like the Armory Drive firmware) from the [armory-drive
-repository](https://github.com/f-secure-foundry/armory-drive).
+repository](https://github.com/usbarmory/armory-drive).
 
 Reproducible builds
 -------------------
 
-By following the [release notes](https://github.com/f-secure-foundry/armory-drive/releases)
+By following the [release notes](https://github.com/usbarmory/armory-drive/releases)
 users can precisely reproduce the Armory Drive firmware binary from source code.
 This leverages Go's native support for 
 [reproducible builds](https://blog.filippo.io/reproducing-go-binaries-byte-by-byte/),
@@ -92,7 +92,7 @@ SHA256 checksum:
     "armory-drive.imx": "MVorRrFrzXT89Gu+FE4/aeX12QiGPcRoHiLuR6Kq+6g=",
     "armory-drive.sdp": "+G9bzK+phhIXb5786VW79poRvLg4T7EnoggDV0E0tL8="
   },
-  "source_url": "https://github.com/f-secure-foundry/armory-drive/tarball/v2021.09.22",
+  "source_url": "https://github.com/usbarmory/armory-drive/tarball/v2021.09.22",
   "source_sha256": "X6rkBnT+Ht3kBcJXJ7YK4RvIXEZ16VnkT5xy6iNVvBc=",
   "tool_chain": "tamago version go1.17.1 linux/amd64",
   "build_args": {
@@ -110,7 +110,7 @@ is appended to the release manifest:
 ```
 
 These signed release manifests are generated with the
-[create_release](https://github.com/f-secure-foundry/armory-drive-log/tree/master/cmd/create_release)
+[create_release](https://github.com/usbarmory/armory-drive-log/tree/master/cmd/create_release)
 tool.
 
 Transparency Log
@@ -124,7 +124,7 @@ structure as depicted in the following figure:
 The log's root hash, along with the `origin name` string (e.g. `Armory Drive Prod 2`)
 and `tree size` (e.g. `1`), are written to a `checkpoint` which is signed by the
 Armory Drive Log private key (the corresponding public key is published
-[here](https://github.com/f-secure-foundry/armory-drive-log/blob/master/keys/armory-drive-log.pub)).
+[here](https://github.com/usbarmory/armory-drive-log/blob/master/keys/armory-drive-log.pub)).
 Again, the signature is in Go sumdb [signed note](https://pkg.go.dev/golang.org/x/mod/sumdb/note) format:
 
 ```
@@ -136,7 +136,7 @@ KvoY5jZIlLScjQlPBPGjM1U4I4uI6N57z5tD63CpFgo=
 ```
 
 The creation and signing of this checkpoint is performed by a GitHub action triggered by the
-[push_to_master](https://github.com/f-secure-foundry/armory-drive-log/blob/master/.github/workflows/push_to_master.yaml)
+[push_to_master](https://github.com/usbarmory/armory-drive-log/blob/master/.github/workflows/push_to_master.yaml)
 workflow.
 
 The Armory Drive Log private key is kept on GitHub servers so that it can be
@@ -147,7 +147,7 @@ key is tighly controlled and known only by F-Secure.
 
 When a new firmware release needs to be published its signed release manifest is
 appended to the Armory Drive
-[log](https://github.com/f-secure-foundry/armory-drive-log/blob/master/log/seq/00/00/00/00/00)
+[log](https://github.com/usbarmory/armory-drive-log/blob/master/log/seq/00/00/00/00/00)
 and a new checkpoint is generated:
 
 ![armory-drive-log-v5.png](images/armory-drive-log-v5.png)
@@ -157,7 +157,7 @@ Inclusion verification
 
 To ensure the firmware is valid, clients must verify that it is present in the
 transparency log. The inclusion verification is performed by both the Armory Drive
-[installer](https://github.com/f-secure-foundry/armory-drive/tree/master/cmd/armory-drive-install)
+[installer](https://github.com/usbarmory/armory-drive/tree/master/cmd/armory-drive-install)
 and the Armory Drive firmware itself.
 
 The installer can check the presence of the relevant hash directly against the published

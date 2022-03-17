@@ -27,4 +27,4 @@ When iCloud backup is enabled then the [iCloud security model](https://support.a
 applies.
 
 A summary of all cryptographic key material can be found in the
-[API Specifications](https://github.com/f-secure-foundry/armory-drive/wiki/Specifications).
+[API Specifications](https://github.com/usbarmory/armory-drive/wiki/Specifications).

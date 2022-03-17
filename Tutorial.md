@@ -3,12 +3,12 @@
 ## Introduction
 
 The [Armory Drive](https://www.f-secure.com/armory-drive) from [F-Secure Foundry](https://foundry.f-secure.com)
-provides a pocket encrypted drive solution based on the [USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki).
+provides a pocket encrypted drive solution based on the [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki).
 
 It allows one-tap unlock of a microSD backed encrypted USB drive through
 its companion [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524) over Bluetooth.
 
-See the [detailed specifications](https://github.com/f-secure-foundry/armory-drive/wiki/Specifications)
+See the [detailed specifications](https://github.com/usbarmory/armory-drive/wiki/Specifications)
 for full explanation of the security model.
 
 [![Watch the video](https://img.youtube.com/vi/Sv2wdVkp03A/hqdefault.jpg)](https://youtu.be/Sv2wdVkp03A)
@@ -16,13 +16,13 @@ for full explanation of the security model.
 ## Installation
 
 The Armory Drive firmware is meant to be executed on the
-[USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki),
-see the following [purchasing information](https://github.com/f-secure-foundry/usbarmory/wiki#purchasing).
+[USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki),
+see the following [purchasing information](https://github.com/usbarmory/usbarmory/wiki#purchasing).
 
 The [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524) must be
 installed on your mobile device.
 
-* [Latest firmware release](https://github.com/f-secure-foundry/armory-drive/releases/latest)
+* [Latest firmware release](https://github.com/usbarmory/armory-drive/releases/latest)
 * [Latest iOS app release](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524)
 
 The Armory Drive firmware can be installed and upgraded by the Armory Drive
@@ -123,10 +123,10 @@ The application supports Face ID or passcode authentication for the unlock opera
 
 ## Backup
 
-Your data can be lost without proper care or backup, make sure to read the [FAQ](https://github.com/f-secure-foundry/armory-drive/wiki/Frequently-Asked-Questions-(FAQ)) and specifically the following items:
+Your data can be lost without proper care or backup, make sure to read the [FAQ](https://github.com/usbarmory/armory-drive/wiki/Frequently-Asked-Questions-(FAQ)) and specifically the following items:
 
-* [What happens if I lose or break my phone?](https://github.com/f-secure-foundry/armory-drive/wiki/Frequently-Asked-Questions-(FAQ)#what-happens-if-i-lose-or-break-my-phone)
-* [What happens if I lose or break the USB armory?](https://github.com/f-secure-foundry/armory-drive/wiki/Frequently-Asked-Questions-(FAQ)#what-happens-if-i-lose-or-break-the-microsd-card)
-* [What happens if I lose or break the microSD card?](https://github.com/f-secure-foundry/armory-drive/wiki/Frequently-Asked-Questions-(FAQ)#what-happens-if-i-lose-or-break-the-microsd-card)
+* [What happens if I lose or break my phone?](https://github.com/usbarmory/armory-drive/wiki/Frequently-Asked-Questions-(FAQ)#what-happens-if-i-lose-or-break-my-phone)
+* [What happens if I lose or break the USB armory?](https://github.com/usbarmory/armory-drive/wiki/Frequently-Asked-Questions-(FAQ)#what-happens-if-i-lose-or-break-the-microsd-card)
+* [What happens if I lose or break the microSD card?](https://github.com/usbarmory/armory-drive/wiki/Frequently-Asked-Questions-(FAQ)#what-happens-if-i-lose-or-break-the-microsd-card)
 
 In case data loss is a concern, carefully review the available recovery options to plan ahead.

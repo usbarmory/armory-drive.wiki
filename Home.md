@@ -2,7 +2,7 @@ Welcome to the F-Secure Armory Drive wiki.
 
 # Introduction
 
-The [Armory Drive](https://www.f-secure.com/armory-drive) from [F-Secure Foundry](https://foundry.f-secure.com) provides a pocket encrypted drive solution based on the [USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki).
+The [Armory Drive](https://www.f-secure.com/armory-drive) from [F-Secure Foundry](https://foundry.f-secure.com) provides a pocket encrypted drive solution based on the [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki).
 
 It allows one-tap unlock of a microSD backed encrypted USB drive through
 its companion [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524).
@@ -12,12 +12,12 @@ its companion [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-se
 # Installation
 
 The Armory Drive firmware must be installed on your
-[USB armory Mk II](https://github.com/f-secure-foundry/usbarmory/wiki) device.
+[USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki) device.
 
 The [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524) must be
 installed on your mobile device.
 
-* [Latest firmware release](https://github.com/f-secure-foundry/armory-drive/releases/latest)
+* [Latest firmware release](https://github.com/usbarmory/armory-drive/releases/latest)
 * [Latest iOS app release](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524)
 
 The Armory Drive firmware can be installed and upgraded by the Armory Drive
@@ -25,11 +25,11 @@ installer (`armory-drive-install` found in all releases). The installer and
 firmware work together through a combination of Secure Boot and Firmware
 Transparency frameworks to authenticate firmware updates.
 
-[Secure Boot](https://github.com/f-secure-foundry/armory-drive/wiki/Secure-Boot)
+[Secure Boot](https://github.com/usbarmory/armory-drive/wiki/Secure-Boot)
 allows firmware authentication with burned in read-only public keys as well as
 confidential configuration storage with device specific hardware keys.
 
-[Firmware Transparency](https://github.com/f-secure-foundry/armory-drive/wiki/Firmware-Transparency)
+[Firmware Transparency](https://github.com/usbarmory/armory-drive/wiki/Firmware-Transparency)
 allows tamper-evident firmware authentication by the installer as well as the
 device firmware when receiving the update.
 
@@ -44,10 +44,10 @@ by the installer.
 
 # Documentation
 
-* [Tutorial](https://github.com/f-secure-foundry/armory-drive/wiki/Tutorial)
-* [Frequently Asked Questions (FAQ)](https://github.com/f-secure-foundry/armory-drive/wiki/Frequently-Asked-Questions-(FAQ))
-* [Specifications](https://github.com/f-secure-foundry/armory-drive/wiki/Specifications)
-* [Firmware Updates](https://github.com/f-secure-foundry/armory-drive/wiki/Firmware-Updates)
+* [Tutorial](https://github.com/usbarmory/armory-drive/wiki/Tutorial)
+* [Frequently Asked Questions (FAQ)](https://github.com/usbarmory/armory-drive/wiki/Frequently-Asked-Questions-(FAQ))
+* [Specifications](https://github.com/usbarmory/armory-drive/wiki/Specifications)
+* [Firmware Updates](https://github.com/usbarmory/armory-drive/wiki/Firmware-Updates)
 
 # Purchasing the USB armory
 
@@ -58,7 +58,7 @@ The USB armory Mk II can be purchased at the following resellers:
   * [HackmoD](http://www.hackmod.de/USB-Armory-Stick-Mark-2)
   * [SparkFun](https://www.sparkfun.com/products/16367)
 
-On such retail units the `armory-drive-installer` tool (found in all Armory Drive [releases](https://github.com/f-secure-foundry/armory-drive/releases)) can be used to install the Armory Drive firmware.
+On such retail units the `armory-drive-installer` tool (found in all Armory Drive [releases](https://github.com/usbarmory/armory-drive/releases)) can be used to install the Armory Drive firmware.
 
 Additionally [F-Secure Foundry](https://foundry.f-secure.com) accepts orders for units pre-provisioned
 with Armory Drive firmware, in retail or bulk quantities, from companies/OEMs/resellers at usbarmory@f-secure.com.
@@ -107,4 +107,4 @@ When iCloud backup is enabled then the [iCloud security model](https://support.a
 applies.
 
 A summary of all cryptographic key material can be found in the
-[API Specifications](https://github.com/f-secure-foundry/armory-drive/wiki/Specifications).
+[API Specifications](https://github.com/usbarmory/armory-drive/wiki/Specifications).
