@@ -103,7 +103,7 @@ The contents of the microSD card are lost.
 ## What is the firmware technology running on the USB armory?
 
 The F-Secure Armory Drive device firmware is a bare metal unikernel written in
-F-Secure own [TamaGo](https://github.com/usbarmory/tamago) framework.
+the [TamaGo](https://github.com/usbarmory/tamago) framework.
 
 This open source framework allows powerful and secure firmware to be created
 with minimal attack surface and dependencies, solely using a high-level memory

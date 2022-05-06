@@ -2,7 +2,8 @@ Welcome to the F-Secure Armory Drive wiki.
 
 # Introduction
 
-The [Armory Drive](https://www.f-secure.com/armory-drive) from [F-Secure Foundry](https://foundry.f-secure.com) provides a pocket encrypted drive solution based on the [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki).
+The [Armory Drive](https://www.withsecure.com/en/solutions/innovative-security-hardware/armory-drive)
+provides a pocket encrypted drive solution based on the [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki).
 
 It allows one-tap unlock of a microSD backed encrypted USB drive through
 its companion [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524).
@@ -60,17 +61,17 @@ The USB armory Mk II can be purchased at the following resellers:
 
 On such retail units the `armory-drive-installer` tool (found in all Armory Drive [releases](https://github.com/usbarmory/armory-drive/releases)) can be used to install the Armory Drive firmware.
 
-Additionally [F-Secure Foundry](https://foundry.f-secure.com) accepts orders for units pre-provisioned
-with Armory Drive firmware, in retail or bulk quantities, from companies/OEMs/resellers at usbarmory@f-secure.com.
+Additionally [WithSecure Foundry](https://foundry.withsecure.com) accepts orders for units pre-provisioned
+with Armory Drive firmware, in retail or bulk quantities, from companies/OEMs/resellers at usbarmory@withsecure.com.
 
 # Support
 
 If you think anything is missing on this wiki, or require further support,
-please email us at usbarmory@f-secure.com.
+please email us at usbarmory@withsecure.com.
 
 # License
 
-Copyright (c) F-Secure Corporation
+Copyright (c) WithSecure Corporation
 
 This program is free software: you can redistribute it and/or modify it under
 the terms of the GNU General Public License as published by the Free Software

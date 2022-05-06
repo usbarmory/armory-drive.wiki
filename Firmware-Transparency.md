@@ -1,9 +1,12 @@
 Introduction
 ------------
 
-The [Armory Drive](https://www.f-secure.com/armory-drive) from [F-Secure Foundry](https://foundry.f-secure.com) provides a pocket encrypted drive solution based on the [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki). It allows one-tap unlock of a microSD backed encrypted USB drive through its companion [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524).
+The [Armory Drive](https://www.withsecure.com/en/solutions/innovative-security-hardware/armory-drive)
+provides a pocket encrypted drive solution based on the [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki).
+It allows one-tap unlock of a microSD backed encrypted USB drive through its
+companion [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524).
 
-F-Secure provides [binary releases](https://github.com/usbarmory/armory-drive/releases)
+Binary releases are [available](https://github.com/usbarmory/armory-drive/releases)
 for the [Armory Drive](https://github.com/usbarmory/armory-drive/wiki) firmware, all
 releases include the `armory-drive-install` tool which provides interactive upgrade of all installation modes. 
 

@@ -1,4 +1,4 @@
-F-Secure provides [binary releases](https://github.com/usbarmory/armory-drive/releases)
+Binary releases are [available](https://github.com/usbarmory/armory-drive/releases)
 for the Armory Drive firmware.
 
 The binary release includes the `armory-drive-installer` tool (for Linux,
