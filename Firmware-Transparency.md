@@ -184,7 +184,7 @@ Note that these fields are all base64 encoded:
 ```
 
 The presence of the leaf hashes allows the firmware to prove to itself that the
-checkpoint provided when the the currently-running firmware was installed is consistent
+checkpoint provided when the currently-running firmware was installed is consistent
 with (i.e. an ancestor of) the new one, ensuring that the tree history has not been compromised.
 
 ![inclusion-verification.png](images/inclusion-verification.png)
