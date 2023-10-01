@@ -1,9 +1,9 @@
 Binary releases are [available](https://github.com/usbarmory/armory-drive/releases)
 for the Armory Drive firmware.
 
-The binary release includes the `armory-drive-installer` tool (for Linux,
-Windows and macOS) to guide through initial installation of such releases and
-Secure Boot activation.
+The binary release includes the `armory-drive-install` tool (for Linux, Windows
+and macOS) to guide through initial installation of such releases and Secure
+Boot activation.
 
 > :warning: :lock: loading signed releases triggers secure boot activation which is an
 > *irreversible operation* to be performed **at your own risk**, carefully
@@ -37,5 +37,5 @@ The installer supports the following installation modes:
   *not recommended for protection of sensitive data* where device tampering is a
   risk.
 
-The `armory-drive-installer` provides interactive installation for all modes
-and is the recommended way to use the Armory Drive firmware.
+The `armory-drive-install` provides interactive installation for all modes and
+is the recommended way to use the Armory Drive firmware.
