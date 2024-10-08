@@ -79,7 +79,8 @@ button.
 
 ![image-20201013144948000](images/image-20201013144948000.png)
 
-> :warning: only on macOS versions before Big Sur, due to a macOS bug, the `Initialise...` might not work.
+> [!INFO]
+> On macOS versions before Big Sur, due to a macOS bug, the `Initialise...` might not work.
 > In such cases the `Disk Utility` program must be invoked manually.
 
 ![image-20201013145157395](images/image-20201013145157395.png)

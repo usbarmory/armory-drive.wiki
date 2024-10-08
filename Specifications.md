@@ -162,7 +162,8 @@ The backup, recovery and migration to a new MD of the companion app is a local
 process, performed within the companion app. In other words no interaction with
 the UA is required.
 
-> :warning: these recovery procedures do *not* provide protection in
+> [!WARNING]
+> These recovery procedures do *not* provide protection in
 > case of failures or data loss on the UA.
 
 ## Key wipe
