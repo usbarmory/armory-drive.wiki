@@ -79,7 +79,7 @@ button.
 
 ![image-20201013144948000](images/image-20201013144948000.png)
 
-> [!INFO]
+> [!NOTE]
 > On macOS versions before Big Sur, due to a macOS bug, the `Initialise...` might not work.
 > In such cases the `Disk Utility` program must be invoked manually.
 
