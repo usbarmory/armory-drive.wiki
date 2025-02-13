@@ -1,6 +1,6 @@
 # Armory Drive FAQ
 
-## How can I install and use F-Secure Armory Drive ?
+## How can I install and use Armory Drive ?
 
 1. Install our [firmware release](https://github.com/usbarmory/armory-drive/releases) on a
    your [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki).
@@ -16,11 +16,11 @@ necessary to perform an emergency recovery.
 
 To do so launch the `armory-drive-install` tool, included with all [binary releases](https://github.com/usbarmory/armory-drive/releases), with the `-R` flag and follow instructions.
 
-## How does F-Secure Armory Drive protect my data?
+## How does Armory Drive protect my data?
 
-The USB armory device, when using the F-Secure Armory Drive firmware, performs
-on-device encryption/decryption of the microSD card contents using hardware
-accelerated AES-128-CBC full disk encryption (FDE).
+The USB armory device, when using the Armory Drive firmware, performs on-device
+encryption/decryption of the microSD card contents using hardware accelerated
+AES-128-CBC full disk encryption (FDE).
 
 Encryption keys are freshly created at each pairing using the device True
 Random Number Generator, to protect Bluetooth communication with mutual
@@ -36,9 +36,9 @@ The microSD card encryption key is derived from the combination of:
 This guarantees that the microSD card contents can be unlocked only with the right
 combination of USB armory device and unlocked paired mobile phone.
 
-## How does the USB armory protects F-Secure Armory Drive firmware and configuration?
+## How does the USB armory protects Armory Drive firmware and configuration?
 
-The F-Secure Armory Drive firmware is meant to run on [Secure Booted](https://github.com/usbarmory/usbarmory/wiki/Secure-boot-(Mk-II))
+The Armory Drive firmware is meant to run on [Secure Booted](https://github.com/usbarmory/usbarmory/wiki/Secure-boot-(Mk-II))
 USB armory Mk II devices.
 
 [Secure boot](https://github.com/usbarmory/armory-drive/wiki/Secure-Boot)
@@ -46,7 +46,7 @@ allows firmware authentication with burned in read-only public keys, as well as
 confidential configuration storage with device specific hardware keys.
 
 Additionally [Firmware Transparency](https://github.com/usbarmory/armory-drive/wiki/Firmware-Transparency)
-allows tamper-evident firmware authentication, this is performed on F-Secure
+allows tamper-evident firmware authentication, this is performed on OEM
 signed releases by both the installer tool as well as the device firmware.
 
 ## The drive name does not match the one I see in the mobile app!
@@ -66,15 +66,15 @@ While the armory can be locked manually at any time either through the mobile ap
 
 When detaching without safe removal (e.g. eject) the same common recommendations of standard drives apply, data loss or corruption might happen if write operations are being performed. Also for this reason it is always recommended to simply eject the drive from the OS to lock it.
 
-## Can I use the F-Secure Armory Drive on an iPad?
+## Can I use the Armory Drive on an iPad?
 
 Absolutely! But you will need another computer to format the microSD card if it's the first usage, as  iPadOS does not offer the possibility to format peripherals.
 
-## Can I pair the F-Secure Armory Drive a second time?
+## Can I pair the Armory Drive a second time?
 
 Yes, but the pairing process will generate new encryption keys, which means the current microSD card content will be lost.
 
-## Can I pair with more than one F-Secure Armory Drive
+## Can I pair with more than one Armory Drive
 
 Yes, an arbitrary number of USB armory devices, running the Armory Drive firmware, can be paired and selected for use in the mobile app, each device will be assigned its own key material and treated separately.
 
@@ -92,7 +92,7 @@ If you don't have a backup of the recovery QR code, the content of the microSD c
 
 ## What happens if I lose or break the USB armory?
 
-The contents of the microSD card are lost in either case as the USB armory [holds part of the decryption key](https://github.com/usbarmory/armory-drive/wiki/Frequently-Asked-Questions-(FAQ)#how-does-f-secure-armory-drive-protect-my-data).
+The contents of the microSD card are lost in either case as the USB armory [holds part of the decryption key](https://github.com/usbarmory/armory-drive/wiki/Frequently-Asked-Questions-(FAQ)#how-does-armory-drive-protect-my-data).
 
 This also means that a malicious party cannot extract the full decryption key from a stolen unit.
 
@@ -102,12 +102,12 @@ The contents of the microSD card are lost.
 
 ## What is the firmware technology running on the USB armory?
 
-The F-Secure Armory Drive device firmware is a bare metal unikernel written in
-the [TamaGo](https://github.com/usbarmory/tamago) framework.
+The Armory Drive device firmware is a bare metal unikernel written in the
+[TamaGo](https://github.com/usbarmory/tamago) framework.
 
 This open source framework allows powerful and secure firmware to be created
 with minimal attack surface and dependencies, solely using a high-level memory
 safe programming language (Go).
 
-The F-Secure Armory Drive firmware is also open source and published in
+The Armory Drive firmware is also open source and published in
 [this repository](https://github.com/usbarmory/armory-drive).

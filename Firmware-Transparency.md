@@ -1,8 +1,8 @@
 Introduction
 ------------
 
-The [Armory Drive](https://www.withsecure.com/en/solutions/innovative-security-hardware/armory-drive)
-provides a pocket encrypted drive solution based on the [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki).
+Armory Drive provides a pocket encrypted drive solution based on the
+[USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki).
 It allows one-tap unlock of a microSD backed encrypted USB drive through its
 companion [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524).
 
@@ -27,15 +27,15 @@ by the installer.
 | Secure Boot        | Firmware Transparency |
 |--------------------|-----------------------|
 |           disabled | Yes                   |
-| with F-Secure keys | Yes                   |
+|      with OEM keys | Yes                   |
 | with user own keys | No                    |
 
-All the published Armory Drive firmware
+All published Armory Drive firmware
 [releases](https://github.com/usbarmory/armory-drive/releases) are
-signed with the F-Secure Armory Drive firmware private key, each release is also appended to a
+signed with the Armory Drive firmware private key, each release is also appended to a
 [publicly verifiable log](https://github.com/usbarmory/armory-drive-log).
 
-The authenticity of each release is verified with the corresponding F-Secure Armory Drive
+The authenticity of each release is verified with the corresponding Armory Drive
 firmware public [key](https://github.com/usbarmory/armory-drive-log/blob/master/keys/armory-drive.pub).
 
 Threat model
@@ -104,7 +104,7 @@ SHA256 checksum:
 }
 ```
 
-The manifest is signed with the F-Secure Armory Drive Firmware private key. The
+The manifest is signed with the Armory Drive Firmware private key. The
 signature, in Go sumdb [signed note](https://pkg.go.dev/golang.org/x/mod/sumdb/note) format,
 is appended to the release manifest:
 
@@ -146,7 +146,7 @@ The Armory Drive Log private key is kept on GitHub servers so that it can be
 provided to the action in the form of a GitHub
 [secret](https://docs.github.com/en/actions/security-guides/encrypted-secrets).
 While the Armory Drive *log* key is shared with GitHub the Armory Drive *firmware*
-key is tighly controlled and known only by F-Secure.
+key is tighly controlled and known only by USB armory maintainers.
 
 When a new firmware release needs to be published its signed release manifest is
 appended to the Armory Drive

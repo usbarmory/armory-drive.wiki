@@ -22,16 +22,17 @@ by the installer.
 | Secure Boot        | Firmware Transparency |
 |--------------------|-----------------------|
 |           disabled | Yes                   |
-| with F-Secure keys | Yes                   |
+|      with OEM keys | Yes                   |
 | with user own keys | No                    |
 
-The installer, as well as the device itself when receiving an update of F-Secure signed releases, authenticates
-all updates through [tamper-evident logs](https://github.com/usbarmory/armory-drive-log)
-powered by Google [transparency](https://binary.transparency.dev/) framework.
+The installer, as well as the device itself when receiving an update of OEM
+signed releases, authenticates all updates through
+[tamper-evident logs](https://github.com/usbarmory/armory-drive-log) powered by Google
+[transparency](https://binary.transparency.dev/) framework.
 
 The `armory-drive-install` tool is the recommended way to upgrade the Armory
-Drive firmware, alternatively *only users of F-Secure signed releases or
-unsigned releases* can upgrade without the need for any tools using the
+Drive firmware, alternatively *only users of OEM signed releases or unsigned releases*
+can upgrade without the need for any tools using the
 [following procedure](https://github.com/usbarmory/armory-drive#firmware-update).
 
 Checking running firmware version

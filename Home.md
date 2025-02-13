@@ -1,9 +1,9 @@
-Welcome to the F-Secure Armory Drive wiki.
+Welcome to the Armory Drive wiki.
 
 # Introduction
 
-The [Armory Drive](https://www.withsecure.com/en/solutions/innovative-security-hardware/armory-drive)
-provides a pocket encrypted drive solution based on the [USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki).
+Armory Drive] provides a pocket encrypted drive solution based on the
+[USB armory Mk II](https://github.com/usbarmory/usbarmory/wiki).
 
 It allows one-tap unlock of a microSD backed encrypted USB drive through
 its companion [F-Secure Armory Drive iOS app](https://apps.apple.com/us/app/f-secure-armory-drive/id1571708524).
@@ -40,7 +40,7 @@ by the installer.
 | Secure Boot        | Firmware Transparency |
 |--------------------|-----------------------|
 |           disabled | Yes                   |
-| with F-Secure keys | Yes                   |
+|      with OEM keys | Yes                   |
 | with user own keys | No                    |
 
 # Documentation
