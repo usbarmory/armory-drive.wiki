@@ -60,8 +60,9 @@ The USB armory Mk II can be purchased at the following resellers:
 
 On such retail units the `armory-drive-install` tool (found in all Armory Drive [releases](https://github.com/usbarmory/armory-drive/releases)) can be used to install the Armory Drive firmware.
 
-Additionally [WithSecure Foundry](https://foundry.withsecure.com) accepts orders for units pre-provisioned
-with Armory Drive firmware, in retail or bulk quantities, from companies/OEMs/resellers at usbarmory@inversepath.com.
+Additionally we accept orders for units pre-provisioned with Armory Drive
+firmware, in retail or bulk quantities, from companies/OEMs/resellers at
+usbarmory@inversepath.com.
 
 # Support
 
